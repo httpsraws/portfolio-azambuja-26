@@ -1,0 +1,2841 @@
+{
+  "aprender-sem-fritar": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/11 - Philips/01_Philips.jpg",
+      "alt": {
+        "pt": "Campanha Aprender Sem Fritar, Philips Walita × Duolingo",
+        "en": "Aprender Sem Fritar campaign, Philips Walita × Duolingo"
+      }
+    },
+    "headline": {
+      "pt": "Cozinhar e aprender não precisam fritar a cabeça de ninguém.",
+      "en": "Cooking and learning don't have to fry anyone's brain."
+    },
+    "insight": {
+      "pt": [
+        "A nova Airfryer Philips Walita chega com as funções tecnológicas como grande destaque. Mas, para a Geração Z, tecnologia nova também pode soar como mais uma coisa para aprender."
+      ],
+      "en": [
+        "The new Philips Walita Airfryer launches with its smart features as the headline. But for Gen Z, new technology can also feel like one more thing to learn."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Uma collab inusitada com o Duolingo, com tom divertido e de conscientização: mostrar que cozinhar pratos saudáveis e aprender coisas novas não precisam fritar a cabeça de ninguém."
+      ],
+      "en": [
+        "An unexpected collab with Duolingo, witty and awareness-driven: showing that cooking healthy meals and learning new things doesn't have to fry anyone's brain."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/11 - Philips/02_Philips.jpg",
+          "alt": {
+            "pt": "Peça da campanha Aprender Sem Fritar",
+            "en": "Aprender Sem Fritar campaign piece"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "A Airfryer e o Duolingo dividem a cena para lançar as funções tecnológicas do produto de um jeito leve, divertido e feito para a Geração Z.",
+          "en": "The Airfryer and Duolingo share the stage to launch the product's smart features in a light, playful way, built for Gen Z."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "stack",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/11 - Philips/03_Philips.jpg",
+            "alt": {
+              "pt": "Peça 03 da campanha Aprender Sem Fritar",
+              "en": "Aprender Sem Fritar campaign piece 03"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/11 - Philips/04_Philips.jpg",
+            "alt": {
+              "pt": "Peça 04 da campanha Aprender Sem Fritar",
+              "en": "Aprender Sem Fritar campaign piece 04"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/11 - Philips/05_Philips.jpg",
+            "alt": {
+              "pt": "Peça 05 da campanha Aprender Sem Fritar",
+              "en": "Aprender Sem Fritar campaign piece 05"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "bacio-zero": {
+    "hero": {
+      "type": "embed",
+      "provider": "vimeo",
+      "id": "1213313203",
+      "title": "Bacio Zero | Bacio di Latte",
+      "ratio": "9 / 16",
+      "bg": "#f5f0eb"
+    },
+    "headline": {
+      "pt": "Zero açúcar.\n100% da experiência.",
+      "en": "Zero sugar.\n100% of the experience."
+    },
+    "insight": {
+      "pt": [
+        "Quem escolhe uma opção zero não quer abrir mão do prazer. O desafio era provar que o autêntico gelato italiano continua indulgente, mesmo sem açúcar."
+      ],
+      "en": [
+        "Choosing a zero-sugar option should not mean giving up pleasure. The challenge was to prove that authentic Italian gelato stays indulgent, even without sugar."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Uma campanha de lançamento com elegância, frescor e sofisticação artesanal, que destaca a pureza dos ingredientes e o sabor inconfundível do gelato da Bacio di Latte."
+      ],
+      "en": [
+        "A launch campaign with elegance, freshness and artisanal sophistication, spotlighting pure ingredients and the unmistakable taste of Bacio di Latte's gelato."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "gallery",
+        "layout": "flush2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/01 - Bacio Zero/02_Bacio.jpg",
+            "alt": {
+              "pt": "Textura do gelato Bacio Zero",
+              "en": "Bacio Zero gelato texture"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/01 - Bacio Zero/03_Bacio.jpg",
+            "alt": {
+              "pt": "Fotografia de produto Bacio Zero",
+              "en": "Bacio Zero product photography"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Zero açúcar mantém 100% da experiência indulgente.",
+          "en": "Zero sugar preserves 100% of the indulgent experience."
+        }
+      }
+    ]
+  },
+  "picole-oficial-rock-in-rio": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/13 - Bacio Rock in Rio/01_BacioRockInRio.jpg",
+      "alt": {
+        "pt": "Key visual Picolé Oficial: roqueira com guitarra segurando um picolé Bacio di Latte",
+        "en": "Picolé Oficial key visual: rocker with a guitar holding a Bacio di Latte popsicle"
+      },
+      "ratio": "16 / 9",
+      "bg": "#c8811f"
+    },
+    "headline": {
+      "pt": "Dois clássicos.\nO mesmo palco.",
+      "en": "Two classics.\nOne stage."
+    },
+    "insight": {
+      "pt": [
+        "Todo Rock in Rio tem seus clássicos: o riff que o público inteiro canta junto, a pulseira no braço, o ingresso guardado de lembrança. São esses detalhes que transformam cada edição em memória."
+      ],
+      "en": [
+        "Every Rock in Rio has its classics: the riff the whole crowd sings along to, the wristband on your arm, the ticket kept as a souvenir. Those details are what turn each edition into a memory."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Apresentar a Bacio di Latte como picolé oficial do Rock in Rio Brasil 2026 tratando o picolé como mais um desses clássicos, unindo a elegância do gelato italiano à atitude do festival."
+      ],
+      "en": [
+        "Introduce Bacio di Latte as the official popsicle of Rock in Rio Brasil 2026 by treating it as one more of those classics, pairing the elegance of Italian gelato with the festival's attitude."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/13 - Bacio Rock in Rio/02_BacioRockInRio.jpg",
+          "alt": {
+            "pt": "Três cartazes da campanha: “Toda edição tem seu clássico”, “Picolé Oficial” e “Dois clássicos. O mesmo palco.”",
+            "en": "Three campaign posters: “Every edition has its classic”, “Picolé Oficial” and “Two classics. One stage.”"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Toda edição tem seu clássico.",
+          "en": "Every edition has its classic."
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/13 - Bacio Rock in Rio/03_BacioRockInRio.jpg",
+          "alt": {
+            "pt": "Grid do sistema visual da campanha, com fotografia, tipografia e ilustrações",
+            "en": "Campaign visual system grid with photography, typography and illustrations"
+          }
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "padded",
+        "items": [
+          {
+            "type": "video",
+            "src": "/projects/13 - Bacio Rock in Rio/Take01.mp4",
+            "alt": {
+              "pt": "Vídeo Take 01 da campanha Bacio di Latte × Rock in Rio",
+              "en": "Take 01 video from the Bacio di Latte × Rock in Rio campaign"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "video",
+          "src": "/projects/13 - Bacio Rock in Rio/Take02.mp4",
+          "alt": {
+            "pt": "Vídeo Take 02 da campanha Bacio di Latte × Rock in Rio",
+            "en": "Take 02 video from the Bacio di Latte × Rock in Rio campaign"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "spacing": "spacious",
+        "text": {
+          "pt": "Da estação de trem ao telão do festival, o picolé ganha as ruas antes de subir ao palco.",
+          "en": "From the train platform to the festival screen, the popsicle hits the streets before it takes the stage."
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/13 - Bacio Rock in Rio/06_BacioRockInRio.jpg",
+          "alt": {
+            "pt": "Cartaz Picolé Oficial em uma estação de trem",
+            "en": "Picolé Oficial poster at a train station"
+          }
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "video",
+          "src": "/projects/13 - Bacio Rock in Rio/Take04.mp4",
+          "alt": {
+            "pt": "Vídeo Take 04 da campanha Bacio di Latte × Rock in Rio",
+            "en": "Take 04 video from the Bacio di Latte × Rock in Rio campaign"
+          }
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "flush2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/07_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Painel de LED com o key visual ao entardecer",
+              "en": "LED billboard with the key visual at dusk"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/08_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Painel com o key visual acima de uma escada rolante do metrô",
+              "en": "Key visual panel above a subway escalator"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "video",
+          "src": "/projects/13 - Bacio Rock in Rio/Take05.mp4",
+          "alt": {
+            "pt": "Vídeo Take 05 da campanha Bacio di Latte × Rock in Rio",
+            "en": "Take 05 video from the Bacio di Latte × Rock in Rio campaign"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "spacing": "spacious",
+        "text": {
+          "pt": "Nas redes, cada sabor entra em cena com o selo de picolé oficial.",
+          "en": "On social, every flavor takes the stage with the official popsicle seal."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/10_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Key visual Picolé Oficial Rock in Rio Brasil 2026",
+              "en": "Picolé Oficial Rock in Rio Brasil 2026 key visual"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/11_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Mão tatuada segurando o picolé com ingresso e pulseira do festival",
+              "en": "Tattooed hand holding the popsicle with a festival ticket and wristband"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/12_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Três picolés Bacio di Latte erguidos contra o céu",
+              "en": "Three Bacio di Latte popsicles raised against the sky"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/13_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Dois amigos sorrindo com picolés de doce de leite e chocolate",
+              "en": "Two friends smiling with dulce de leche and chocolate popsicles"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "flush2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/04_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Embalagem do Picolé Oficial com selo Rock in Rio",
+              "en": "Picolé Oficial packaging with the Rock in Rio seal"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/13 - Bacio Rock in Rio/05_BacioRockInRio.jpg",
+            "alt": {
+              "pt": "Caixa ilustrada do picolé com cenas de show",
+              "en": "Illustrated popsicle box with concert scenes"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "video",
+          "src": "/projects/13 - Bacio Rock in Rio/Take06.mp4",
+          "alt": {
+            "pt": "Vídeo Take 06 da campanha Bacio di Latte × Rock in Rio",
+            "en": "Take 06 video from the Bacio di Latte × Rock in Rio campaign"
+          }
+        }
+      }
+    ]
+  },
+  "estacio-academias": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/14 - Estacio Academias/01_Estacio.gif",
+      "alt": {
+        "pt": "Animação do símbolo da Estácio Academias: losango com gradiente cônico metálico",
+        "en": "Estácio Academias symbol animation: diamond with a metallic conic gradient"
+      },
+      "ratio": "16 / 9",
+      "bg": "#11141b"
+    },
+    "headline": {
+      "pt": "Uma marca.\nTrês academias.",
+      "en": "One brand.\nThree academies."
+    },
+    "insight": {
+      "pt": [
+        "O mercado muda rápido, e quem quer sair na frente precisa de formação prática e atualizada. A Estácio queria reunir seus cursos livres em academias temáticas, cada uma com personalidade própria, sem perder a força de uma única marca."
+      ],
+      "en": [
+        "The market moves fast, and anyone who wants to get ahead needs hands-on, up-to-date training. Estácio wanted to bring its professional courses together into themed academies, each with its own personality, without losing the strength of a single brand."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Uma marca guarda-chuva construída sobre um único símbolo: um losango com gradiente cônico de aspecto metálico. Ele ganha uma combinação de cores própria em cada academia, assim cada submarca se diferencia e todas continuam parte da mesma família."
+      ],
+      "en": [
+        "An umbrella brand built on a single symbol: a diamond with a metallic conic gradient. It takes on its own color pairing in each academy, so every sub-brand stands apart while still belonging to the same family."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/04_Estacio.png",
+          "alt": {
+            "pt": "Logotipo Estácio Escolas & Academias",
+            "en": "Estácio Escolas & Academias logo"
+          }
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/03_Estacio.png",
+          "alt": {
+            "pt": "Atributos da marca: versátil, disruptivo, moderno e profissional",
+            "en": "Brand attributes: versatile, disruptive, modern and professional"
+          }
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/05_Estacio.png",
+          "alt": {
+            "pt": "Os três símbolos das academias, cada um com sua combinação de cores",
+            "en": "The three academy symbols, each with its own color pairing"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "O mesmo símbolo, três paletas. Cada academia assume sua cor e mantém a assinatura da marca-mãe.",
+          "en": "One symbol, three palettes. Each academy takes on its own color while keeping the master brand signature."
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/02_Estacio.png",
+          "alt": {
+            "pt": "Assinaturas das três submarcas: Marketing Analítico, Inteligência Artificial e Recursos Humanos",
+            "en": "Lockups of the three sub-brands: Analytical Marketing, Artificial Intelligence and Human Resources"
+          }
+        }
+      },
+      {
+        "kind": "chapter",
+        "eyebrow": {
+          "pt": "Academia de",
+          "en": "Academy of"
+        },
+        "title": {
+          "pt": "Marketing Analítico",
+          "en": "Analytical Marketing"
+        },
+        "gradient": [
+          "#1f2bff",
+          "#4ee8f5"
+        ],
+        "text": {
+          "pt": "79% dos profissionais de marketing dizem ter dificuldade em trabalhar com métricas. A academia nasce para quem quer coletar e interpretar os KPIs que importam, transformar insights em estratégia e medir resultados com precisão.",
+          "en": "79% of marketing professionals say they struggle to work with metrics. The academy is built for people who want to collect and read the KPIs that matter, turn insights into strategy and measure results with precision."
+        },
+        "logo": "/projects/14 - Estacio Academias/logo_ama.svg"
+      },
+      {
+        "kind": "gallery",
+        "layout": "flush2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/06_Estacio.jpg",
+            "alt": {
+              "pt": "Cartaz da Academia de Marketing Analítico no metrô: 86% dos consumidores estão dispostos a pagar mais por uma experiência superior",
+              "en": "Analytical Marketing Academy subway poster: 86% of consumers are willing to pay more for a better experience"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/07_Estacio.jpg",
+            "alt": {
+              "pt": "Cartaz da Academia de Marketing Analítico no metrô: 79% dos profissionais de marketing alegam ter desafios em trabalhar com métricas",
+              "en": "Analytical Marketing Academy subway poster: 79% of marketing professionals struggle to work with metrics"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/10_Estacio.jpg",
+          "alt": {
+            "pt": "Landing page da Academia de Marketing Analítico em um notebook",
+            "en": "Analytical Marketing Academy landing page on a laptop"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Dados que geram resultados. Nas mídias digitais, a academia apresenta as ferramentas do dia a dia do profissional: GA4, Power BI, Tag Manager e dashboards.",
+          "en": "Data that drives results. Across digital media, the academy showcases the everyday tools of the trade: GA4, Power BI, Tag Manager and dashboards."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_h1.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_h2.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_h3.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_h4.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_h5.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_s1.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_s2.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_s3.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_s4.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_s5.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_p1.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_p2.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_p3.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy portrait post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_v1.jpg",
+            "alt": {
+              "pt": "Story da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy story"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_ama_v2.jpg",
+            "alt": {
+              "pt": "Story da Academia de Marketing Analítico",
+              "en": "Analytical Marketing Academy story"
+            }
+          }
+        ],
+        "narrow": true
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "Em parceria com a Métricas Boss, são cerca de 120 horas de aulas com especialistas reconhecidos pelo mercado, acesso ilimitado por 18 meses e certificação. A régua de CRM apresenta a academia, mostra o que se aprende e quem ensina, e fecha com a oferta de matrícula.",
+          "en": "In partnership with Métricas Boss, it offers around 120 hours of classes with recognized industry experts, 18 months of unlimited access and certification. The CRM sequence introduces the academy, shows what you learn and who teaches it, and closes with the enrollment offer."
+        }
+      },
+      {
+        "kind": "emails",
+        "emails": [
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/11_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/12_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/13_Estacio.png",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 1 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/14_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/15_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/16_Estacio.png",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 2 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/17_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 3 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/18_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 3 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/19_Estacio.png",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 3 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/20_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 4 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/21_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 4 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/22_Estacio.png",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Marketing Analítico",
+                "en": "Analytical Marketing Academy email 4 of the sequence"
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "kind": "chapter",
+        "eyebrow": {
+          "pt": "Academia de",
+          "en": "Academy of"
+        },
+        "title": {
+          "pt": "Recursos Humanos",
+          "en": "Human Resources"
+        },
+        "gradient": [
+          "#00b2ff",
+          "#a98bff"
+        ],
+        "text": {
+          "pt": "O mundo do trabalho está cada vez mais dinâmico e humanizado, e quem souber liderar pessoas e processos sai na frente. Do básico ao avançado, a jornada passa por cultura organizacional, recrutamento com IA, desempenho, diversidade, liderança e saúde mental, com mentoras que somam quase 40 anos em gestão de pessoas.",
+          "en": "The world of work is becoming more dynamic and human, and those who know how to lead people and processes get ahead. From basic to advanced, the journey covers organizational culture, AI-assisted recruiting, performance, diversity, leadership and mental health, guided by mentors with nearly 40 years of combined experience in people management."
+        },
+        "logo": "/projects/14 - Estacio Academias/logo_arh.svg"
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_h1.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Recursos Humanos",
+              "en": "Human Resources Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_h2.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Recursos Humanos",
+              "en": "Human Resources Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_h3.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Recursos Humanos",
+              "en": "Human Resources Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_h4.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Recursos Humanos",
+              "en": "Human Resources Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_h5.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Recursos Humanos",
+              "en": "Human Resources Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_s1.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Recursos Humanos",
+              "en": "Human Resources Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_s2.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Recursos Humanos",
+              "en": "Human Resources Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_s3.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Recursos Humanos",
+              "en": "Human Resources Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_s4.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Recursos Humanos",
+              "en": "Human Resources Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_s5.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Recursos Humanos",
+              "en": "Human Resources Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_p1.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Recursos Humanos",
+              "en": "Human Resources Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_p2.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Recursos Humanos",
+              "en": "Human Resources Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_p3.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Recursos Humanos",
+              "en": "Human Resources Academy portrait post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_v1.jpg",
+            "alt": {
+              "pt": "Story da Academia de Recursos Humanos",
+              "en": "Human Resources Academy story"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_arh_v2.jpg",
+            "alt": {
+              "pt": "Story da Academia de Recursos Humanos",
+              "en": "Human Resources Academy story"
+            }
+          }
+        ],
+        "narrow": true
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Por e-mail, a régua apresenta a academia, a ementa, as mentoras e a oferta para novas matrículas.",
+          "en": "By email, the sequence introduces the academy, the syllabus, the mentors and the offer for new enrollments."
+        }
+      },
+      {
+        "kind": "emails",
+        "emails": [
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/23_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/24_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/25_Estacio.png",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 1 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/26_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/27_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/28_Estacio.png",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 2 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/29_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 3 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/30_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 3 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/31_Estacio.png",
+              "alt": {
+                "pt": "E-mail 3 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 3 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/32_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 4 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/33_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 4 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/34_Estacio.png",
+              "alt": {
+                "pt": "E-mail 4 da régua da Academia de Recursos Humanos",
+                "en": "Human Resources Academy email 4 of the sequence"
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "kind": "chapter",
+        "eyebrow": {
+          "pt": "Academia de",
+          "en": "Academy of"
+        },
+        "title": {
+          "pt": "Inteligência Artificial",
+          "en": "Artificial Intelligence"
+        },
+        "gradient": [
+          "#2a3cff",
+          "#c6f121"
+        ],
+        "text": {
+          "pt": "Uma jornada de 12 meses para aprender IA do zero ao avançado, com conteúdo atualizado todo mês. Tecnologia, modernidade, disrupção e autoridade guiam uma linguagem feita para quem quer dominar o futuro e impulsionar a carreira.",
+          "en": "A 12-month journey to learn AI from zero to advanced, with content updated every month. Technology, modernity, disruption and authority guide a language made for people who want to master the future and boost their careers."
+        },
+        "logo": "/projects/14 - Estacio Academias/logo_aia.svg"
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/35_Estacio.png",
+          "alt": {
+            "pt": "Atributos da Academia de Inteligência Artificial: tecnologia, modernidade, disrupção e autoridade",
+            "en": "Artificial Intelligence Academy attributes: technology, modernity, disruption and authority"
+          }
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/36_Estacio.png",
+          "alt": {
+            "pt": "Iconografia da Academia de Inteligência Artificial sobre fundo verde-limão",
+            "en": "Artificial Intelligence Academy iconography on a lime green background"
+          }
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "compare",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/09_Estacio.jpg",
+            "alt": {
+              "pt": "Landing page da Academia de Inteligência Artificial com a identidade anterior",
+              "en": "Artificial Intelligence Academy landing page with the previous identity"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/08_Estacio.jpg",
+            "alt": {
+              "pt": "Landing page da Academia de Inteligência Artificial com a nova identidade",
+              "en": "Artificial Intelligence Academy landing page with the new identity"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "IA não é o futuro, é o agora. Os anúncios convidam a dominar ChatGPT, DeepSeek, Midjourney e outras ferramentas, do zero ao pro.",
+          "en": "AI is not the future, it is now. The ads invite people to master ChatGPT, DeepSeek, Midjourney and other tools, from zero to pro."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_h1.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_h2.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_h3.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_h4.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy digital banner"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_h5.jpg",
+            "alt": {
+              "pt": "Banner digital da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy digital banner"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_s1.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_s2.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_s3.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_s4.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy square post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_s5.jpg",
+            "alt": {
+              "pt": "Post quadrado da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy square post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_p1.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_p2.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy portrait post"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_p3.jpg",
+            "alt": {
+              "pt": "Post vertical da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy portrait post"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_v1.jpg",
+            "alt": {
+              "pt": "Story da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy story"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/midia_aia_v2.jpg",
+            "alt": {
+              "pt": "Story da Academia de Inteligência Artificial",
+              "en": "Artificial Intelligence Academy story"
+            }
+          }
+        ],
+        "narrow": true
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "A nova identidade também reorganiza peças de evento, como a masterclass gratuita no YouTube: o grafismo da academia substitui a rede de pontos genérica e o verde-limão ganha protagonismo.",
+          "en": "The new identity also reshapes event pieces, such as the free masterclass on YouTube: the academy pattern replaces the generic dot network, and lime green takes center stage."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "compare",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/43_Estacio.jpg",
+            "alt": {
+              "pt": "Post da masterclass de Inteligência Artificial com a identidade anterior",
+              "en": "Artificial Intelligence masterclass post with the previous identity"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/14 - Estacio Academias/42_Estacio.jpg",
+            "alt": {
+              "pt": "Post da masterclass de Inteligência Artificial com a nova identidade",
+              "en": "Artificial Intelligence masterclass post with the new identity"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Nas redes, a jornada Especialista em IA convida para três aulas ao vivo, com a linguagem de código da marca.",
+          "en": "On social, the AI Specialist journey invites people to three live classes, using the brand’s code-inspired language."
+        }
+      },
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/14 - Estacio Academias/37_Estacio.jpg",
+          "alt": {
+            "pt": "Posts da jornada Especialista em IA: informações, convite e datas das aulas",
+            "en": "AI Specialist journey posts: info, invitation and class dates"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "Para quem já é aluno, a régua de CRM traz o calendário de lives da turma, com temas que vão da IA na sociedade contemporânea à análise de dados e geração de imagens com ChatGPT.",
+          "en": "For enrolled students, the CRM sequence shares the class live-session calendar, with topics ranging from AI in contemporary society to data analysis and image generation with ChatGPT."
+        }
+      },
+      {
+        "kind": "emails",
+        "emails": [
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/39_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/40_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 1 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/41_Estacio.png",
+              "alt": {
+                "pt": "E-mail 1 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 1 of the sequence"
+              }
+            }
+          ],
+          [
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/44_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/40_Estacio.jpg",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 2 of the sequence"
+              }
+            },
+            {
+              "type": "image",
+              "src": "/projects/14 - Estacio Academias/41_Estacio.png",
+              "alt": {
+                "pt": "E-mail 2 da régua da Academia de Inteligência Artificial",
+                "en": "Artificial Intelligence Academy email 2 of the sequence"
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cartela-brahmiada": {
+    "hero": {
+      "type": "image",
+      "src": "/covers/02_Capa_Alife.webp",
+      "alt": {
+        "pt": "Cartela Brahmiada, campanha da Copa do Mundo 2026",
+        "en": "Cartela Brahmiada, 2026 World Cup campaign"
+      },
+      "ratio": "16 / 9"
+    },
+    "headline": {
+      "pt": "A Copa do Mundo,\nvista da mesa do bar.",
+      "en": "The World Cup,\nseen from the bar table."
+    },
+    "insight": {
+      "pt": [
+        "Em dia de jogo, a vibração mais genuína do torcedor brasileiro está na mesa de bar: futebol, chopp trincando e o calor dos botecos tradicionais."
+      ],
+      "en": [
+        "On match day, the most genuine energy of Brazilian fans lives at the bar table: soccer, ice-cold draft beer and the warmth of traditional botecos."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Cartela Brahmiada: uma parceria dos botecos Boa Praça e Tatu Bola com a Ambev durante a Copa do Mundo de 2026, celebrando os torcedores reunidos no boteco."
+      ],
+      "en": [
+        "Cartela Brahmiada: a partnership between the Boa Praça and Tatu Bola bars and Ambev during the 2026 World Cup, celebrating fans gathered at the boteco."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "statement",
+        "align": "center",
+        "text": {
+          "pt": "Dois filmes para a Copa: o clima de boteco em dia de jogo e o chopp gelado servido com colarinho perfeito.",
+          "en": "Two films for the World Cup: boteco atmosphere on match day and ice-cold draft beer with the perfect foam collar."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid2",
+        "items": [
+          {
+            "type": "embed",
+            "provider": "vimeo",
+            "id": "1213318809",
+            "title": "Cartela Brahmiada — 01",
+            "ratio": "9 / 16"
+          },
+          {
+            "type": "embed",
+            "provider": "vimeo",
+            "id": "1213318103",
+            "title": "Cartela Brahmiada — 02",
+            "ratio": "9 / 16"
+          }
+        ]
+      }
+    ]
+  },
+  "playoffs-2k23": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/05 - Nike/01_Nike.gif",
+      "alt": {
+        "pt": "Animação 8-bit da campanha playOffs 2K23",
+        "en": "playOffs 2K23 8-bit animation"
+      }
+    },
+    "headline": {
+      "pt": "Os playoffs da NBA em 8-bit.",
+      "en": "The NBA playoffs in 8-bit."
+    },
+    "insight": {
+      "pt": [
+        "Em um mundo cheio de visuais modernos e complexos, o basquete é uma válvula de escape: o respiro de quem só quer chegar em casa e ver seu time jogar.",
+        "E boa parte dos fãs da NBA cresceu jogando games retrô, hoje conectados à liga por jogos como o NBA 2K."
+      ],
+      "en": [
+        "In a world full of modern, complex visuals, basketball is an escape valve: a breath of fresh air for anyone who just wants to come home and watch their team play.",
+        "And many NBA fans grew up playing retro games, now connected to the league through titles like NBA 2K."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Usar a estética 8-bit e o pixel art como linguagem da campanha: leveza que diferencia, nostalgia que conecta e uma experiência imediata e memorável para torcedores e jogadores."
+      ],
+      "en": [
+        "Use 8-bit and pixel art as the campaign language: lightness that stands out, nostalgia that connects, and an immediate, memorable experience for fans and gamers."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/05 - Nike/02_Nike.jpg",
+          "alt": {
+            "pt": "Peça 02 da campanha playOffs 2K23",
+            "en": "playOffs 2K23 piece 02"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "O pixel art remete às origens dos videogames e cria uma conexão emocional imediata com quem vive o basquete dentro e fora das telas.",
+          "en": "Pixel art harks back to the origins of video games, creating an immediate emotional connection with people who live basketball on and off screen."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/03_Nike.jpg",
+            "alt": {
+              "pt": "Peça 03 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 03"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/04_Nike.jpg",
+            "alt": {
+              "pt": "Peça 04 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 04"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/05_Nike.jpg",
+            "alt": {
+              "pt": "Peça 05 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 05"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "stack",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/06_Nike.jpg",
+            "alt": {
+              "pt": "Peça 06 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 06"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/07_Nike.jpg",
+            "alt": {
+              "pt": "Peça 07 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 07"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/08_Nike.jpg",
+            "alt": {
+              "pt": "Peça 08 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 08"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/09_Nike.jpg",
+            "alt": {
+              "pt": "Peça 09 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 09"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/05 - Nike/10_Nike.jpg",
+            "alt": {
+              "pt": "Peça 10 da campanha playOffs 2K23",
+              "en": "playOffs 2K23 piece 10"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "casa-santa": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/09 - Casa Santa/01_CasaSanta.webp",
+      "alt": {
+        "pt": "Identidade animada da Casa Santa",
+        "en": "Casa Santa animated identity"
+      }
+    },
+    "headline": {
+      "pt": "“Tá fazendo arte, menino?”",
+      "en": "“Are you making art, kid?”"
+    },
+    "insight": {
+      "pt": [
+        "Cultura ainda é vista como algo tradicional, chato e quadrado. Mas, no Rio, a arte pulsa em qualquer lugar: das telas aos postes."
+      ],
+      "en": [
+        "Culture is still seen as rigid, traditional and boring. But in Rio, art lives everywhere: from canvas to lampposts."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Uma identidade para o centro cultural e botânico de Santa Teresa, construída sobre três pilares — descontração, desmistificar e divertir — para viver a arte com a naturalidade de quem bebe um copo d’água na cozinha."
+      ],
+      "en": [
+        "An identity for Santa Teresa's cultural and botanical center, built on three pillars — relaxation, demystifying and entertaining — so art is lived as naturally as having a glass of water in your own kitchen."
+      ]
+    },
+    "columns": [
+      1,
+      1.15
+    ],
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/09 - Casa Santa/02_CasaSanta.jpg",
+          "alt": {
+            "pt": "Apresentação da marca Casa Santa",
+            "en": "Casa Santa brand presentation"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "A Casa Santa nasce para ser a referência cultural de Santa Teresa — das artes plásticas ao quintal botânico — trazendo a essência carioca para dentro de casa.",
+          "en": "Casa Santa is born to be Santa Teresa's cultural hub — from fine arts to a botanical garden — bringing the Carioca spirit home."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "padded",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/03_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 03",
+              "en": "Casa Santa — piece 03"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/04_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 04",
+              "en": "Casa Santa — piece 04"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/05_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 05",
+              "en": "Casa Santa — piece 05"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/06_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 06",
+              "en": "Casa Santa — piece 06"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/07_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 07",
+              "en": "Casa Santa — piece 07"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/08_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 08",
+              "en": "Casa Santa — piece 08"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/09_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 09",
+              "en": "Casa Santa — piece 09"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/10_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 10",
+              "en": "Casa Santa — piece 10"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/11_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 11",
+              "en": "Casa Santa — piece 11"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/12_CasaSanta.png",
+            "alt": {
+              "pt": "Casa Santa — peça 12",
+              "en": "Casa Santa — piece 12"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/13_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 13",
+              "en": "Casa Santa — piece 13"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/14_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 14",
+              "en": "Casa Santa — piece 14"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/15_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 15",
+              "en": "Casa Santa — piece 15"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/16_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 16",
+              "en": "Casa Santa — piece 16"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/17_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 17",
+              "en": "Casa Santa — piece 17"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/18_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 18",
+              "en": "Casa Santa — piece 18"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/19_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 19",
+              "en": "Casa Santa — piece 19"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/20_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 20",
+              "en": "Casa Santa — piece 20"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/21_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 21",
+              "en": "Casa Santa — piece 21"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/09 - Casa Santa/22_CasaSanta.jpg",
+            "alt": {
+              "pt": "Casa Santa — peça 22",
+              "en": "Casa Santa — piece 22"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "ler-para-crer": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/10 - Estadao/01_Estadao.jpg",
+      "alt": {
+        "pt": "Campanha Ler para Crer, Estadão",
+        "en": "Ler para Crer campaign, Estadão"
+      }
+    },
+    "headline": {
+      "pt": "Credibilidade é tudo.",
+      "en": "Credibility is everything."
+    },
+    "insight": {
+      "pt": [
+        "Em uma era de polarização digital e excesso de desinformação, narrativas vazias se espalham com facilidade."
+      ],
+      "en": [
+        "In an era of digital polarization and rampant misinformation, baseless narratives spread with ease."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Uma campanha de mídia exterior que valoriza a imprensa investigativa e a profundidade analítica do Estadão, transformando a leitura fundamentada na única barreira sólida contra narrativas vazias."
+      ],
+      "en": [
+        "An out-of-home campaign celebrating Estadão's investigative journalism and analytical depth, turning well-founded reading into the only solid barrier against baseless narratives."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/10 - Estadao/02_Estadao.jpg",
+          "alt": {
+            "pt": "Peça 02 da campanha Ler para Crer",
+            "en": "Ler para Crer piece 02"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "Ler para crer: a campanha leva às ruas a força de um dos jornais mais tradicionais do país.",
+          "en": "Ler para Crer (Read to Believe): the campaign takes one of the country's most traditional newspapers to the streets."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "stack",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/10 - Estadao/03_Estadao.jpg",
+            "alt": {
+              "pt": "Peça 03 da campanha Ler para Crer",
+              "en": "Ler para Crer piece 03"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/10 - Estadao/04_Estadao.jpg",
+            "alt": {
+              "pt": "Peça 04 da campanha Ler para Crer",
+              "en": "Ler para Crer piece 04"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/10 - Estadao/05_Estadao.jpg",
+            "alt": {
+              "pt": "Peça 05 da campanha Ler para Crer",
+              "en": "Ler para Crer piece 05"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/10 - Estadao/06_Estadao.jpg",
+            "alt": {
+              "pt": "Peça 06 da campanha Ler para Crer",
+              "en": "Ler para Crer piece 06"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "autoria-feminina": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/12 - Autoria Feminina/01_AutoriaFeminina.jpg",
+      "alt": {
+        "pt": "Campanha Autoria Feminina, Damásio",
+        "en": "Autoria Feminina campaign, Damásio"
+      }
+    },
+    "headline": {
+      "pt": "O Direito brasileiro tem autoria feminina.",
+      "en": "Brazilian law has female authorship."
+    },
+    "insight": {
+      "pt": [
+        "Por muito tempo, o Direito brasileiro foi escrito sem mulheres — e contra elas. Trabalhar, votar, constituir família ou viver sem violência precisaram ser criados, disputados e institucionalizados.",
+        "Mulheres transformaram vivências em leis que hoje sustentam a vida de milhões, mas esses feitos ainda são pouco conhecidos."
+      ],
+      "en": [
+        "For a long time, Brazilian law was written without women — and against them. Working, voting, raising a family or living free from violence had to be created, fought for and institutionalized.",
+        "Women turned lived experience into laws that support millions of lives today, yet these achievements remain largely unknown."
+      ]
+    },
+    "idea": {
+      "pt": [
+        "O Damásio transforma essas conquistas jurídicas em mensagens públicas de agradecimento às mulheres que as conquistaram, mostrando o quanto do Direito brasileiro tem autoria feminina."
+      ],
+      "en": [
+        "Damásio turns these legal milestones into public thank-you messages to the women who achieved them, showing how much of Brazilian law has female authorship."
+      ]
+    },
+    "columns": [
+      1.3,
+      1
+    ],
+    "blocks": [
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "Cada construção e avanço nas leis foi resultado de mulheres dentro do sistema jurídico e político.",
+          "en": "Every landmark and advancement in the law was driven by women within the legal and political spheres."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "stack",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/12 - Autoria Feminina/02_AutoriaFeminina.png",
+            "alt": {
+              "pt": "Peça 02 da campanha Autoria Feminina",
+              "en": "Autoria Feminina piece 02"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/12 - Autoria Feminina/03_AutoriaFeminina.png",
+            "alt": {
+              "pt": "Peça 03 da campanha Autoria Feminina",
+              "en": "Autoria Feminina piece 03"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "feausp-academy": {
+    "hero": {
+      "type": "embed",
+      "provider": "youtube",
+      "id": "8zcCaruFKTM",
+      "title": "FEAUSP Academy — Manifesto",
+      "ratio": "16 / 9"
+    },
+    "headline": {
+      "pt": "Antecipando mercados.\nFormando líderes.",
+      "en": "Anticipating markets.\nShaping leaders."
+    },
+    "insight": {
+      "pt": [],
+      "en": []
+    },
+    "idea": {
+      "pt": [],
+      "en": []
+    },
+    "intro": {
+      "pt": [
+        "A FEAUSP Academy leva o conhecimento da FEA-USP, referência há mais de 75 anos em Economia, Administração, Contabilidade e Atuária, a profissionais de todo o Brasil, com pós-graduação, MBA e certificações 100% online.",
+        "O desafio de marca era traduzir essa tradição para o digital sem perder autoridade. O sistema combina o azul institucional, o amarelo como acento, retratos de profissionais e um bloco de cor que ancora a assinatura e enquadra cada peça, com a mesma voz da comunicação institucional à mídia de conversão."
+      ],
+      "en": [
+        "FEAUSP Academy brings the knowledge of FEA-USP, a reference for over 75 years in Economics, Business, Accounting and Actuarial Science, to professionals across Brazil, with 100% online graduate programs, MBAs and certifications.",
+        "The brand challenge was to carry that tradition into digital without losing authority. The system combines institutional blue, yellow as an accent, portraits of professionals and a block of color that anchors the signature and frames every piece, keeping one voice from institutional communication to conversion media."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[INSTITUCIONAL]",
+          "en": "[INSTITUTIONAL]"
+        },
+        "title": {
+          "pt": "Uma nova porta de entrada para a USP",
+          "en": "A new way into USP"
+        },
+        "text": {
+          "pt": "Peças institucionais apresentaram a iniciativa digital da FEAUSP, a nova plataforma e o novo site.",
+          "en": "Institutional pieces introduced FEAUSP's digital initiative, the new platform and the new website."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "padded",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/FEAUSP_INSTI_1200x628_3.png",
+            "alt": {
+              "pt": "Banner: Conheça o novo site FEAUSP Academy",
+              "en": "Banner: Meet the new FEAUSP Academy website"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/02_Institucional_NovaPlataforma.webp",
+            "alt": {
+              "pt": "Post: Saiba tudo sobre a nova plataforma FEAUSP Academy",
+              "en": "Post: Learn all about the new FEAUSP Academy platform"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/01_Institucional_IniciativaDigital.webp",
+            "alt": {
+              "pt": "Post: Conheça a Iniciativa Digital da FEAUSP",
+              "en": "Post: Meet FEAUSP's Digital Initiative"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/03_Institucional_IniciativaDigital_CF.webp",
+            "alt": {
+              "pt": "Post: Conheça a Iniciativa Digital da FEAUSP, certificado pela FEAUSP Academy",
+              "en": "Post: Meet FEAUSP's Digital Initiative, certified by FEAUSP Academy"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[MÍDIA]",
+          "en": "[MEDIA]"
+        },
+        "title": {
+          "pt": "Três linhas, uma jornada",
+          "en": "Three lines, one journey"
+        },
+        "text": {
+          "pt": "A matrícula raramente acontece no primeiro contato. A mídia acompanhou a decisão em três etapas, com um carrossel por curso: apresentar, aprofundar e converter.",
+          "en": "Enrollment rarely happens on first contact. Media followed the decision in three stages, with one carousel per course: introduce, deepen and convert."
+        },
+        "textSize": "lg"
+      },
+      {
+        "kind": "lines",
+        "tabs": [
+          {
+            "label": {
+              "pt": "Awareness",
+              "en": "Awareness"
+            },
+            "text": {
+              "pt": "Apresentar a proposta de cada certificação.",
+              "en": "Introducing each certification's proposition."
+            },
+            "items": [
+              {
+                "src": "/projects/15 - FEAUSP Academy/04_Awareness_GrowthMarketing.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Growth Marketing",
+                  "en": "Growth Marketing"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/05_Awareness_DataScience.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Data Science para Finanças",
+                  "en": "Data Science for Finance"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/06_Awareness_CorporateFinance.webp",
+                "cards": 4,
+                "label": {
+                  "pt": "Corporate Finance",
+                  "en": "Corporate Finance"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/07_Awareness_MercadoFinanceiro.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Mercado Financeiro e Investimentos",
+                  "en": "Financial Markets and Investments"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/08_Awareness_IAParaNegocios.webp",
+                "cards": 4,
+                "label": {
+                  "pt": "IA para Negócios",
+                  "en": "AI for Business"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "pt": "Consideração",
+              "en": "Consideration"
+            },
+            "text": {
+              "pt": "Detalhar conteúdo, ferramentas e o perfil que cada curso forma.",
+              "en": "Detailing the content, the tools and the profile each course develops."
+            },
+            "items": [
+              {
+                "src": "/projects/15 - FEAUSP Academy/09_Consideracao_GrowthMarketing.webp",
+                "cards": 5,
+                "label": {
+                  "pt": "Growth Marketing",
+                  "en": "Growth Marketing"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/10_Consideracao_DataScience.webp",
+                "cards": 5,
+                "label": {
+                  "pt": "Data Science para Finanças",
+                  "en": "Data Science for Finance"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/11_Consideracao_CorporateFinance.webp",
+                "cards": 5,
+                "label": {
+                  "pt": "Corporate Finance",
+                  "en": "Corporate Finance"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/12_Consideracao_MercadoFinanceiro.webp",
+                "cards": 5,
+                "label": {
+                  "pt": "Mercado Financeiro e Investimentos",
+                  "en": "Financial Markets and Investments"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/13_Consideracao_IAParaNegocios.webp",
+                "cards": 5,
+                "label": {
+                  "pt": "IA para Negócios",
+                  "en": "AI for Business"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "pt": "Performance",
+              "en": "Performance"
+            },
+            "text": {
+              "pt": "O diferencial da USP e o convite direto à matrícula.",
+              "en": "The USP advantage and a direct invitation to enroll."
+            },
+            "items": [
+              {
+                "src": "/projects/15 - FEAUSP Academy/14_Performance_GrowthMarketing.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Growth Marketing",
+                  "en": "Growth Marketing"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/15_Performance_CorporateFinance.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Corporate Finance",
+                  "en": "Corporate Finance"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/16_Performance_MercadoFinanceiro.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "Mercado Financeiro e Investimentos",
+                  "en": "Financial Markets and Investments"
+                }
+              },
+              {
+                "src": "/projects/15 - FEAUSP Academy/17_Performance_IAParaNegocios.webp",
+                "cards": 3,
+                "label": {
+                  "pt": "IA para Negócios",
+                  "en": "AI for Business"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[SOCIAL]",
+          "en": "[SOCIAL]"
+        },
+        "title": {
+          "pt": "Conteúdo que constrói autoridade",
+          "en": "Content that builds authority"
+        },
+        "text": {
+          "pt": "No orgânico, uma linha editorial diária sobre economia, mercado financeiro e inteligência artificial. Abaixo, as capas dos stories publicados de dezembro a abril.",
+          "en": "On organic social, a daily editorial line on the economy, financial markets and artificial intelligence. Below, the covers of the stories published from December to April."
+        }
+      },
+      {
+        "kind": "stories",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/01_dez_growth.webp",
+            "alt": {
+              "pt": "Story: Descubra o Growth Marketing",
+              "en": "Story: Discover Growth Marketing"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/02_dez_ia_cocacola.webp",
+            "alt": {
+              "pt": "Story: Coca-Cola aposta na criatividade gerada por IA",
+              "en": "Story: Coca-Cola bets on AI-generated creativity"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/03_dez_selic.webp",
+            "alt": {
+              "pt": "Story: Com a Selic em alta, o que muda para os investidores?",
+              "en": "Story: With the Selic rate rising, what changes for investors?"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/04_dez_xpeng.webp",
+            "alt": {
+              "pt": "Story: XPeng lança SUV elétrico com IA avançada",
+              "en": "Story: XPeng launches an electric SUV with advanced AI"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/05_dez_cf.webp",
+            "alt": {
+              "pt": "Story: O futuro exige planejamento financeiro estratégico",
+              "en": "Story: The future demands strategic financial planning"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/06_dez_captacao.webp",
+            "alt": {
+              "pt": "Story: Captação recorde no Brasil",
+              "en": "Story: Record fundraising in Brazil"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/07_dez_zero.webp",
+            "alt": {
+              "pt": "Story: Mercado Financeiro e Investimentos",
+              "en": "Story: Financial Markets and Investments"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/08_dez_iadesign.webp",
+            "alt": {
+              "pt": "Story: IA + Design",
+              "en": "Story: AI + Design"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/09_dez_retro.webp",
+            "alt": {
+              "pt": "Story: 2024: um ano de transformações e aprendizados",
+              "en": "Story: 2024: a year of change and learning"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/10_dez_natal.webp",
+            "alt": {
+              "pt": "Story: Mensagem de Natal",
+              "en": "Story: Christmas message"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/11_jan_retro1.webp",
+            "alt": {
+              "pt": "Story: Retrospectiva 2024: IA no mercado financeiro",
+              "en": "Story: 2024 in review: AI in financial markets"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/12_jan_retro2.webp",
+            "alt": {
+              "pt": "Story: Retrospectiva 2024: avanços tecnológicos e desafios globais",
+              "en": "Story: 2024 in review: tech advances and global challenges"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/13_jan_bigideas.webp",
+            "alt": {
+              "pt": "Story: 5 big ideas",
+              "en": "Story: 5 big ideas"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/14_jan_dados2025.webp",
+            "alt": {
+              "pt": "Story: 2025: revolução em dados no mercado financeiro",
+              "en": "Story: 2025: a data revolution in financial markets"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/15_jan_growth2025.webp",
+            "alt": {
+              "pt": "Story: 2025 será o ano do crescimento estratégico",
+              "en": "Story: 2025 will be the year of strategic growth"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/16_jan_finaldesemana.webp",
+            "alt": {
+              "pt": "Story: Final de semana chegando",
+              "en": "Story: The weekend is coming"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/17_jan_aulamagna.webp",
+            "alt": {
+              "pt": "Story: Aula Magna para alunos matriculados",
+              "en": "Story: Inaugural lecture for enrolled students"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/18_jan_ianegocios.webp",
+            "alt": {
+              "pt": "Story: IA nos negócios",
+              "en": "Story: AI in business"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/19_jan_drex.webp",
+            "alt": {
+              "pt": "Story: Drex, a moeda digital",
+              "en": "Story: Drex, the digital currency"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/20_jan_conteudos.webp",
+            "alt": {
+              "pt": "Story: Os conteúdos das certificações já estão disponíveis",
+              "en": "Story: Certification content is now available"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/21_jan_copom.webp",
+            "alt": {
+              "pt": "Story: O que especialistas projetam para o Copom",
+              "en": "Story: What experts expect from Copom"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/22_jan_ata.webp",
+            "alt": {
+              "pt": "Story: A primeira ata do Copom de 2025",
+              "en": "Story: The first Copom minutes of 2025"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/23_fev_deepseek.webp",
+            "alt": {
+              "pt": "Story: DeepSeek, a IA que está moldando o futuro",
+              "en": "Story: DeepSeek, the AI shaping the future"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/24_fev_brasilia.webp",
+            "alt": {
+              "pt": "Story: Brasil na liderança da IA",
+              "en": "Story: Brazil leading in AI"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/25_fev_mercado.webp",
+            "alt": {
+              "pt": "Story: O mercado financeiro está em constante mudança",
+              "en": "Story: Financial markets are constantly changing"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/26_fev_automacao.webp",
+            "alt": {
+              "pt": "Story: Automação no mercado financeiro",
+              "en": "Story: Automation in financial markets"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/27_fev_cliente.webp",
+            "alt": {
+              "pt": "Story: IA e a revolução na experiência do cliente",
+              "en": "Story: AI and the customer-experience revolution"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/28_fev_chatbots.webp",
+            "alt": {
+              "pt": "Story: Chatbots de IA distorcem notícias",
+              "en": "Story: AI chatbots distort the news"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/29_fev_xijinping.webp",
+            "alt": {
+              "pt": "Story: O encontro de Xi Jinping com gigantes da tecnologia",
+              "en": "Story: Xi Jinping meets tech giants"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/30_fev_nyt.webp",
+            "alt": {
+              "pt": "Story: IA no jornalismo: o The New York Times mudou de ideia",
+              "en": "Story: AI in journalism: The New York Times changed its mind"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/31_fev_meme.webp",
+            "alt": {
+              "pt": "Story: Meme",
+              "en": "Story: Meme"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/32_fev_universidades.webp",
+            "alt": {
+              "pt": "Story: As melhores universidades da América Latina em 2025",
+              "en": "Story: Latin America's best universities in 2025"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/33_mar_tecnologia.webp",
+            "alt": {
+              "pt": "Story: Tecnologia na educação: equilíbrio ou distração?",
+              "en": "Story: Technology in education: balance or distraction?"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/34_mar_riscos.webp",
+            "alt": {
+              "pt": "Story: Riscos fiscais em alta",
+              "en": "Story: Fiscal risks on the rise"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/35_mar_copom.webp",
+            "alt": {
+              "pt": "Story: O mercado está de olho no Copom",
+              "en": "Story: The market is watching Copom"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/36_mar_selic.webp",
+            "alt": {
+              "pt": "Story: Nova taxa Selic anunciada",
+              "en": "Story: New Selic rate announced"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/37_mar_futuro.webp",
+            "alt": {
+              "pt": "Story: O futuro chegou: IA publica estudo revisado por pares",
+              "en": "Story: The future is here: AI publishes a peer-reviewed study"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/38_mar_nubank.webp",
+            "alt": {
+              "pt": "Story: O futuro da IA no atendimento já começou",
+              "en": "Story: The future of AI in customer service has begun"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/39_mar_habilidades.webp",
+            "alt": {
+              "pt": "Story: As habilidades mais valorizadas pelo mercado",
+              "en": "Story: The skills the market values most"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/40_mar_iadados.webp",
+            "alt": {
+              "pt": "Story: IA e dados na revolução financeira",
+              "en": "Story: AI and data in the financial revolution"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/41_abr_mito.webp",
+            "alt": {
+              "pt": "Story: Mito ou verdade: a IA vai acabar com sua carreira?",
+              "en": "Story: Myth or fact: will AI end your career?"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/42_abr_manus.webp",
+            "alt": {
+              "pt": "Story: A startup chinesa Manus e as IAs autônomas",
+              "en": "Story: Chinese startup Manus and autonomous AIs"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/43_abr_lideres.webp",
+            "alt": {
+              "pt": "Story: A IA já é realidade no mundo dos negócios",
+              "en": "Story: AI is already a reality in business"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/44_abr_mudancas.webp",
+            "alt": {
+              "pt": "Story: Você está preparado para as mudanças do mercado?",
+              "en": "Story: Are you ready for market changes?"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/social/45_abr_inovacoes.webp",
+            "alt": {
+              "pt": "Story: As inovações que estão transformando o mercado financeiro",
+              "en": "Story: The innovations transforming financial markets"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[ICONOGRAFIA]",
+          "en": "[ICONOGRAPHY]"
+        },
+        "title": {
+          "pt": "Ícones dos destaques",
+          "en": "Highlight icons"
+        },
+        "text": {
+          "pt": "A iconografia criada para os destaques do Instagram, em uma paleta única da marca.",
+          "en": "The icon set created for the Instagram highlights, in a single brand palette."
+        }
+      },
+      {
+        "kind": "icons",
+        "bg": "#001f66",
+        "items": [
+          {
+            "src": "/projects/15 - FEAUSP Academy/icons/01_icone_material.svg"
+          },
+          {
+            "src": "/projects/15 - FEAUSP Academy/icons/02_icone_faq.svg"
+          },
+          {
+            "src": "/projects/15 - FEAUSP Academy/icons/03_icone_leitura.svg"
+          },
+          {
+            "src": "/projects/15 - FEAUSP Academy/icons/04_icone_duvidas.svg"
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[AÇÃO PÓS-LANÇAMENTO]",
+          "en": "[POST-LAUNCH ACTION]"
+        },
+        "title": {
+          "pt": "Manifesto 2030",
+          "en": "Manifesto 2030"
+        },
+        "size": "lg",
+        "text": {
+          "pt": "Depois do lançamento da marca, a FEAUSP Academy promoveu o Manifesto 2030: uma trilha de conteúdo gratuita, com professores da USP, sobre as disrupções que vão transformar negócios, carreiras e a economia nos próximos anos.",
+          "en": "After the brand launch, FEAUSP Academy ran Manifesto 2030: a free content track with USP professors on the disruptions that will reshape business, careers and the economy in the years ahead."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "flush3",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/30_Manifesto2030_1.webp",
+            "alt": {
+              "pt": "Carrossel Manifesto 2030, parte 1",
+              "en": "Manifesto 2030 carousel, part 1"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/31_Manifesto2030_2.webp",
+            "alt": {
+              "pt": "Carrossel Manifesto 2030, parte 2: Evento 100% gratuito",
+              "en": "Manifesto 2030 carousel, part 2: 100% free event"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/32_Manifesto2030_3.webp",
+            "alt": {
+              "pt": "Carrossel Manifesto 2030, parte 3",
+              "en": "Manifesto 2030 carousel, part 3"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "eyebrow": {
+          "pt": "[MANIFESTO 2030 · CURADORIA POR IA]",
+          "en": "[MANIFESTO 2030 · AI CURATION]"
+        },
+        "title": {
+          "pt": "As notícias do dia, segundo cada IA",
+          "en": "The day's news, according to each AI"
+        },
+        "text": {
+          "pt": "ChatGPT, DeepSeek e Gemini, as IAs em alta no momento, viraram curadoras: cada uma apontava as principais notícias do dia, mostrando na prática como podem ser usadas como fonte de informação diária.",
+          "en": "ChatGPT, DeepSeek and Gemini, the trending AIs of the moment, became curators: each picked the day's top news, showing in practice how they can serve as a daily source of information."
+        },
+        "divider": false
+      },
+      {
+        "kind": "gallery",
+        "layout": "grid4",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/33_Curadoria_Abertura.webp",
+            "alt": {
+              "pt": "Story: Principais notícias selecionadas pelas IAs",
+              "en": "Story: Top news picked by AIs"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/34_Curadoria_ChatGPT.webp",
+            "alt": {
+              "pt": "Story: notícias selecionadas pelo ChatGPT",
+              "en": "Story: news picked by ChatGPT"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/35_Curadoria_DeepSeek.webp",
+            "alt": {
+              "pt": "Story: notícias selecionadas pelo DeepSeek",
+              "en": "Story: news picked by DeepSeek"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/15 - FEAUSP Academy/36_Curadoria_Gemini.webp",
+            "alt": {
+              "pt": "Story: notícias selecionadas pelo Gemini",
+              "en": "Story: news picked by Gemini"
+            }
+          }
+        ],
+        "rounded": true
+      }
+    ]
+  },
+  "bala-heinz": {
+    "hero": {
+      "type": "image",
+      "src": "/projects/16 - Bala Heinz/01_BalaHeinz_Packshot.jpg",
+      "alt": {
+        "pt": "Embalagem da Bala Heinz",
+        "en": "Bala Heinz candy wrapper"
+      }
+    },
+    "headline": {
+      "pt": "Heinz cria a primeira bala sabor ketchup para o Halloween.",
+      "en": "Heinz creates the first ketchup-flavoured candy for Halloween."
+    },
+    "insight": {
+      "pt": [
+        "Como pregar uma peça naquela pessoa que vive te pedindo um docinho?"
+      ],
+      "en": [
+        "How do you prank that person who is always asking you for a sweet?"
+      ]
+    },
+    "idea": {
+      "pt": [
+        "Neste Halloween a Heinz lança a bala perfeita para Doces ou Travessuras. A primeira bala de ketchup do mundo."
+      ],
+      "en": [
+        "This Halloween, Heinz launches the perfect candy for Trick or Treat. The world's first ketchup candy."
+      ]
+    },
+    "blocks": [
+      {
+        "kind": "media",
+        "media": {
+          "type": "image",
+          "src": "/projects/16 - Bala Heinz/03_BalaHeinz_KeyVisual.jpg",
+          "alt": {
+            "pt": "Vampiro segurando uma Bala Heinz",
+            "en": "Vampire holding a Bala Heinz"
+          }
+        }
+      },
+      {
+        "kind": "statement",
+        "text": {
+          "pt": "Neste Halloween a Heinz decidiu se fantasiar de bala. Se alguém pedir, dê uma. Eles não vão gostar.",
+          "en": "This Halloween, Heinz dressed up as candy. If someone asks, give them one. They won't like it."
+        }
+      },
+      {
+        "kind": "gallery",
+        "layout": "stack",
+        "items": [
+          {
+            "type": "image",
+            "src": "/projects/16 - Bala Heinz/04_BalaHeinz_Manifesto.jpg",
+            "alt": {
+              "pt": "Manifesto Doces ou Travessuras",
+              "en": "Doces ou Travessuras (Trick or Treat) manifesto"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/projects/16 - Bala Heinz/02_BalaHeinz_Prancha.jpg",
+            "alt": {
+              "pt": "Prancha da campanha Bala Heinz",
+              "en": "Bala Heinz campaign board"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

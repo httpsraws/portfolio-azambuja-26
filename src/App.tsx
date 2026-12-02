@@ -8,18 +8,21 @@ import { FishEyeGrid, WorkView } from './components/FishEyeGrid';
 import { ProjectPage } from './components/ProjectPage';
 import { AboutPage } from './components/AboutPage';
 import { MotionPage } from './components/MotionPage';
+import { RadioPage } from './components/RadioPage';
 
-type SitePage = 'work' | 'about' | 'motion';
+type SitePage = 'work' | 'about' | 'motion' | 'radio';
 
 const HOME_TITLE = 'Ricardo Azambuja | Creative Art Director';
 const PAGE_TITLES: Record<SitePage, string> = {
   work: HOME_TITLE,
   about: 'About — Azambuja',
   motion: 'Motion — Azambuja',
+  radio: 'Rádio — Azambuja',
 };
 const PAGE_PATHS: Record<Exclude<SitePage, 'work'>, string> = {
   about: '/about',
   motion: '/motion',
+  radio: '/radio',
 };
 
 /** Reads the top-level page from the URL: /about (/sobre), /motion, otherwise work */
@@ -28,7 +31,18 @@ const getRoutePage = (): SitePage => {
   const path = window.location.pathname;
   if (/^\/(about|sobre)\/?$/i.test(path)) return 'about';
   if (/^\/motion\/?$/i.test(path)) return 'motion';
+  if (/^\/(radio|r%C3%A1dio|rádio)\/?$/i.test(path)) return 'radio';
   return 'work';
+};
+
+/** Work has two separate pages: Freeview (home, "/") and Index (list / grid, "/work") */
+type WorkMode = 'freeview' | 'index';
+type IndexLayout = 'list' | 'grid';
+const INDEX_PATH = '/work';
+const INDEX_TITLE = 'Work — Azambuja';
+const getRouteWorkMode = (): WorkMode => {
+  if (typeof window === 'undefined') return 'freeview';
+  return /^\/(work|index|trabalhos)\/?$/i.test(window.location.pathname) ? 'index' : 'freeview';
 };
 import { CustomCursor } from './components/CustomCursor';
 import { playClickSound } from './utils/sound';
@@ -127,17 +141,17 @@ export default function App() {
       : PROJECTS.findIndex((project) => project.id === HOME_PROJECTS[0].id);
   });
 
-  // Work view: freeview (fish-eye orbit), organic grid or list — remembered per browser
-  const [workView, setWorkView] = useState<WorkView>(() => {
-    try {
-      const saved = localStorage.getItem('rico-portfolio-work-view-v2');
-      if (saved === 'freeview' || saved === 'grid' || saved === 'list') return saved;
-    } catch { /* storage unavailable */ }
-    return 'freeview';
-  });
-  useEffect(() => {
-    try { localStorage.setItem('rico-portfolio-work-view-v2', workView); } catch { /* storage unavailable */ }
-  }, [workView]);
+  // Work page mode: Freeview (home) or Index. Driven by the URL ("/" vs "/work").
+  const [workMode, setWorkModeState] = useState<WorkMode>(() => getRouteWorkMode());
+  const workModeRef = useRef<WorkMode>(workMode);
+  const setWorkMode = useCallback((mode: WorkMode) => {
+    workModeRef.current = mode;
+    setWorkModeState(mode);
+  }, []);
+
+  // Index layout: always opens as a list; grid is a per-visit choice (not remembered)
+  const [indexLayout, setIndexLayout] = useState<IndexLayout>('list');
+  const workView: WorkView = workMode === 'freeview' ? 'freeview' : indexLayout;
 
   // Work page scroll container. Scroll position survives opening a project.
   const homeScrollRef = useRef<HTMLDivElement | null>(null);
@@ -211,7 +225,8 @@ export default function App() {
     if (routeIndex !== null && PROJECTS[routeIndex]) {
       document.title = `${PROJECTS[routeIndex].title} — Azambuja`;
     } else {
-      document.title = PAGE_TITLES[getRoutePage()];
+      const page = getRoutePage();
+      document.title = page === 'work' && getRouteWorkMode() === 'index' ? INDEX_TITLE : PAGE_TITLES[page];
     }
   }, []);
 
@@ -229,7 +244,13 @@ export default function App() {
         const page = getRoutePage();
         setIsProjectPageOpen(false);
         setSitePage(page);
-        document.title = PAGE_TITLES[page];
+        if (page === 'work') {
+          const mode = getRouteWorkMode();
+          setWorkMode(mode);
+          document.title = mode === 'index' ? INDEX_TITLE : PAGE_TITLES.work;
+        } else {
+          document.title = PAGE_TITLES[page];
+        }
       }
     };
 
@@ -314,10 +335,13 @@ export default function App() {
     document.title = PAGE_TITLES[page];
   };
 
-  // Back to Work, optionally switching the view (freeview / grid / list)
-  const handleGoToWork = (view?: WorkView) => {
-    if (view) setWorkView(view);
+  // Azambuja → Freeview (home); Work → Index (list / grid)
+  const handleGoToWork = (mode: WorkMode) => {
+    setWorkMode(mode);
+    // Opening Work from the menu always starts on the list
+    if (mode === 'index') setIndexLayout('list');
     homeScrollTopRef.current = 0;
+    if (homeScrollRef.current) homeScrollRef.current.scrollTop = 0;
     handleCloseProjectPage();
   };
 
@@ -352,10 +376,13 @@ export default function App() {
     setIsProjectPageOpen(false);
     setSitePage('work');
 
-    if (window.location.pathname !== '/' && window.location.pathname !== '') {
-      window.history.pushState({}, '', '/');
+    // Return to whichever Work page is active: Freeview ("/") or Index ("/work")
+    const isIndex = workModeRef.current === 'index';
+    const targetPath = isIndex ? INDEX_PATH : '/';
+    if (window.location.pathname !== targetPath) {
+      window.history.pushState({}, '', targetPath);
     }
-    document.title = 'Ricardo Azambuja | Creative Art Director';
+    document.title = isIndex ? INDEX_TITLE : HOME_TITLE;
   }, []);
 
   // Navigation inside ProjectPage follows the site numbering (HOME_PROJECTS: 01 … 11),
@@ -397,10 +424,16 @@ export default function App() {
         language={language}
         onToggleTheme={handleToggleTheme}
         onToggleLanguage={handleToggleLanguage}
-        activePage={isProjectPageOpen ? 'work' : sitePage}
+        activePage={
+          isProjectPageOpen ? 'work'
+            : sitePage === 'work' ? (workMode === 'index' ? 'work' : 'home')
+              : sitePage
+        }
         onOpenAbout={() => handleOpenPage('about')}
         onOpenMotion={() => handleOpenPage('motion')}
-        onGoHome={() => handleGoToWork()}
+        onOpenRadio={() => handleOpenPage('radio')}
+        onGoHome={() => handleGoToWork('freeview')}
+        onOpenWork={() => handleGoToWork('index')}
       />
 
       {isInitialLoadingComplete && isProjectPageOpen && (
@@ -460,7 +493,7 @@ export default function App() {
           <div
             ref={setHomeScrollRef}
             onScroll={(e) => { homeScrollTopRef.current = e.currentTarget.scrollTop; }}
-            className="home-scroll absolute inset-0 overflow-y-auto overflow-x-hidden"
+            className={`home-scroll absolute inset-0 overflow-x-hidden ${workMode === 'freeview' ? 'overflow-y-hidden' : 'overflow-y-auto'}`}
           >
             <FishEyeGrid
               projects={HOME_PROJECTS}
@@ -468,10 +501,22 @@ export default function App() {
               onOpenProject={handleOpenProjectById}
               scrollContainer={homeScrollRef}
               view={workView}
-              onChangeView={setWorkView}
+              onChangeView={(view) => { if (view !== 'freeview') setIndexLayout(view); }}
             />
           </div>
         </motion.div>
+      )}
+
+      {/* Home statement: fixed at the centre of the screen over the Freeview orbit.
+          Outside the scroll container and click-through, so the projects stay draggable. */}
+      {isInitialLoadingComplete && !isProjectPageOpen && !isPageTransitioning && sitePage === 'work' && workMode === 'freeview' && (
+        <div className="home-statement">
+          <p className="home-statement__text">
+            {language === 'pt'
+              ? 'Ricardo Azambuja é um diretor de arte criativo fã de punk rock e viciado em café, baseado no Rio de Janeiro, Brasil'
+              : 'Ricardo Azambuja is a punk rock stan and coffee addict creative art director based in Rio de Janeiro, Brazil'}
+          </p>
+        </div>
       )}
 
       {/* About & Motion pages */}
@@ -485,6 +530,8 @@ export default function App() {
         >
           {sitePage === 'about' ? (
             <AboutPage language={language} />
+          ) : sitePage === 'radio' ? (
+            <RadioPage language={language} theme={theme} />
           ) : (
             <MotionPage
               language={language}

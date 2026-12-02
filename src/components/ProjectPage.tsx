@@ -9,6 +9,7 @@ import { TuborgProjectContent } from './TuborgProjectContent';
 import { KellogsProjectContent } from './KellogsProjectContent';
 import { CaseStudyContent } from './CaseStudyContent';
 import { CASE_STUDIES } from '../data/caseStudies';
+import { getProjectPath, isPlainClick } from '../utils/routes';
 
 interface ProjectPageProps {
   project: Project;
@@ -54,6 +55,9 @@ const MediaItem: React.FC<MediaItemProps> = ({ image, index, projectTitle, stand
     return padding ? 100 / Number(padding[1]) : 16 / 9;
   })();
   const isPortraitEmbed = Boolean(isIframe && iframeAspectRatio < 0.8);
+  // Render the embed as a real React iframe (not innerHTML) so its load event is reliable
+  const embedSrc = image.embedHTML?.match(/<iframe[^>]*\ssrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g, '&');
+  const embedTitle = image.embedHTML?.match(/<iframe[^>]*\stitle=["']([^"']+)["']/i)?.[1] || image.alt || 'Video';
   const isPortraitMedia = aspectRatio === 'portrait';
 
   // Detect media type and generate candidate paths
@@ -138,10 +142,13 @@ const MediaItem: React.FC<MediaItemProps> = ({ image, index, projectTitle, stand
     }
   };
 
-  // Establish the embed ratio, but keep the placeholder until the iframe fires load.
+  // Establish the embed ratio, but keep the placeholder until the iframe fires load
+  // (with a safety net so a slow or missed load event never leaves the player invisible).
   useEffect(() => {
     if (isIframe) {
       setAspectRatio(isPortraitEmbed ? 'portrait' : 'landscape');
+      const fallback = window.setTimeout(() => setIsLoaded(true), 2500);
+      return () => window.clearTimeout(fallback);
     }
   }, [isIframe, isPortraitEmbed]);
 
@@ -195,9 +202,6 @@ const MediaItem: React.FC<MediaItemProps> = ({ image, index, projectTitle, stand
       >
         {/* Adaptive container that preserves aspect ratio */}
         <div
-          onLoadCapture={(event) => {
-            if (event.target instanceof HTMLIFrameElement) setIsLoaded(true);
-          }}
           data-media-loaded={isLoaded}
           className={`media-frame relative rounded-xl sm:rounded-2xl overflow-hidden bg-neutral-200/70 dark:bg-neutral-900/80 ${!isLoaded && !isPortraitEmbed ? 'aspect-video' : ''} ${isPortraitMedia || isPortraitEmbed ? 'w-auto max-w-full' : 'w-full'}`}
         >
@@ -236,8 +240,19 @@ const MediaItem: React.FC<MediaItemProps> = ({ image, index, projectTitle, stand
                   : isPortraitEmbed
                   ? { aspectRatio: String(iframeAspectRatio), height: 'min(70svh, calc(100svh - 180px))', width: `min(100%, ${iframeAspectRatio * 70}svh)` }
                   : { aspectRatio: String(iframeAspectRatio) }}
-                dangerouslySetInnerHTML={{ __html: image.embedHTML || '' }}
-              />
+              >
+                {embedSrc && (
+                  <iframe
+                    src={embedSrc}
+                    title={embedTitle}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                    onLoad={() => setIsLoaded(true)}
+                    className="absolute inset-0 h-full w-full border-0"
+                  />
+                )}
+              </div>
             </div>
           ) : mediaType === 'video' ? (
             <video
@@ -377,31 +392,31 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
           aria-label={language === 'pt' ? 'Navegação entre projetos' : 'Project navigation'}
         >
           {onPrevProject && (
-            <button
-              type="button"
-              onClick={onPrevProject}
+            <a
+              href={prevProject ? getProjectPath(prevProject.id) : undefined}
+              onClick={(e) => { if (!isPlainClick(e)) return; e.preventDefault(); onPrevProject(); }}
               className="text-[11px] sm:text-xs font-bold uppercase tracking-[-0.01em] text-black/65 dark:text-white/65 hover:text-black dark:hover:text-white transition-colors cursor-pointer inline-flex items-center gap-1.5 active:scale-95 bg-transparent border-0 p-0"
               title={prevProject ? prevProject.title : (language === 'pt' ? 'Projeto anterior' : 'Previous project')}
               aria-label={language === 'pt' ? 'Projeto anterior' : 'Previous project'}
             >
               <ArrowLeft className="w-3.5 h-3.5 stroke-[2.2]" />
               <span>{language === 'pt' ? 'ANTERIOR' : 'PREV'}</span>
-            </button>
+            </a>
           )}
 
           <span className="w-px h-3.5 bg-black/15 dark:bg-white/15" aria-hidden="true" />
 
           {onNextProject && (
-            <button
-              type="button"
-              onClick={onNextProject}
+            <a
+              href={nextProject ? getProjectPath(nextProject.id) : undefined}
+              onClick={(e) => { if (!isPlainClick(e)) return; e.preventDefault(); onNextProject(); }}
               className="text-[11px] sm:text-xs font-bold uppercase tracking-[-0.01em] text-black/65 dark:text-white/65 hover:text-black dark:hover:text-white transition-colors cursor-pointer inline-flex items-center gap-1.5 active:scale-95 bg-transparent border-0 p-0"
               title={nextProject ? nextProject.title : (language === 'pt' ? 'Próximo projeto' : 'Next project')}
               aria-label={language === 'pt' ? 'Próximo projeto' : 'Next project'}
             >
               <span>{language === 'pt' ? 'PRÓXIMO' : 'NEXT'}</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[2.2]" />
-            </button>
+            </a>
           )}
         </nav>
       </motion.footer>

@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Language, Project } from '../types';
 import { CardCover } from './CardCover';
+import { FEAUSPCover } from './FEAUSPCover';
+import { getProjectPath, isPlainClick } from '../utils/routes';
 
 interface FishEyeGridProps {
   projects: Project[];
@@ -11,31 +13,25 @@ interface FishEyeGridProps {
   onChangeView: (view: WorkView) => void;
 }
 
+/** Freeview pan position, kept across mounts so closing a project returns to the same spot */
+const savedPan = { x: 0, y: 0 };
+
 export type WorkView = 'freeview' | 'grid' | 'list';
 
-const VIEWS: { id: WorkView; pt: string; en: string }[] = [
-  { id: 'freeview', pt: 'Freeview', en: 'Freeview' },
-  { id: 'grid', pt: 'Grid', en: 'Grid' },
-  { id: 'list', pt: 'Lista', en: 'List' },
-];
-
-/**
- * Compact organic grid (12 columns desktop / 6 columns mobile).
- * Each row of three pieces fills the 12 columns; varied spans, ratios and small
- * vertical offsets keep it organic without big empty gaps. Repeats every 9 items.
- * c = start column, s = span, mt = vertical offset, ar = aspect ratio.
- */
-const ORGANIC: { c: number; s: number; mt: string; ar: string; mc: number; ms: number }[] = [
-  { c: 1, s: 5, mt: '0vw', ar: '4 / 5', mc: 1, ms: 6 },
-  { c: 6, s: 4, mt: '2.5vw', ar: '1 / 1', mc: 1, ms: 3 },
-  { c: 10, s: 3, mt: '1vw', ar: '3 / 4', mc: 4, ms: 3 },
-  { c: 1, s: 3, mt: '1.5vw', ar: '3 / 4', mc: 1, ms: 3 },
-  { c: 4, s: 5, mt: '0vw', ar: '16 / 11', mc: 4, ms: 3 },
-  { c: 9, s: 4, mt: '2vw', ar: '4 / 5', mc: 1, ms: 6 },
-  { c: 1, s: 4, mt: '0.5vw', ar: '1 / 1', mc: 1, ms: 3 },
-  { c: 5, s: 4, mt: '2vw', ar: '3 / 4', mc: 4, ms: 3 },
-  { c: 9, s: 4, mt: '0vw', ar: '3 / 2', mc: 1, ms: 6 },
-];
+/** Index sub-view icons (list first) */
+const ListIcon: React.FC = () => (
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    <path d="M1.5 3.5h13M1.5 8h13M1.5 12.5h13" />
+  </svg>
+);
+const GridIcon: React.FC = () => (
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    <rect x="1.5" y="1.5" width="5" height="5" />
+    <rect x="9.5" y="1.5" width="5" height="5" />
+    <rect x="1.5" y="9.5" width="5" height="5" />
+    <rect x="9.5" y="9.5" width="5" height="5" />
+  </svg>
+);
 
 /** Diagonal arrow used on the list rows */
 const ArrowDownRight: React.FC = () => (
@@ -59,6 +55,13 @@ const PATTERN: { col: number; row: number; mCol: number; mRow: number }[] = [
 
 const DRAG_THRESHOLD = 5;
 
+/** PT labels for filters that no project uses as its own category */
+const FILTER_LABELS_PT: Record<string, string> = {
+  Illustration: 'Ilustração',
+  Print: 'Print',
+  'Out of Home': 'Out of Home',
+};
+
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -74,25 +77,32 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
   const stageRef = useRef<HTMLDivElement>(null);
   const panRef = useRef<HTMLDivElement>(null);
   const cellRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const cardRefs = useRef<(HTMLElement | null)[]>([]);
   const overlayRef = useRef<HTMLDivElement>(null);
   const isPt = language === 'pt';
 
   // Category filter (grid & list). Keyed by the English label, which is consistent across projects.
   const [category, setCategory] = useState<string>('all');
-  const categoryKey = (p: Project) => p.categoryEn || p.category;
+  const filterKeys = (p: Project) => (p.filters?.length ? p.filters : [p.categoryEn || p.category]);
   const categories = useMemo(() => {
+    // PT label for each key: taken from a project whose own category is that key, else FILTER_LABELS_PT
+    const ptLabel = new Map<string, string>();
+    projects.forEach((p) => {
+      const key = p.categoryEn || p.category;
+      if (!ptLabel.has(key)) ptLabel.set(key, p.category);
+    });
     const map = new Map<string, { key: string; en: string; pt: string; count: number }>();
     projects.forEach((p) => {
-      const key = categoryKey(p);
-      const entry = map.get(key);
-      if (entry) entry.count += 1;
-      else map.set(key, { key, en: key, pt: p.category, count: 1 });
+      filterKeys(p).forEach((key) => {
+        const entry = map.get(key);
+        if (entry) entry.count += 1;
+        else map.set(key, { key, en: key, pt: ptLabel.get(key) ?? FILTER_LABELS_PT[key] ?? key, count: 1 });
+      });
     });
     return Array.from(map.values());
   }, [projects]);
   const visibleProjects = useMemo(
-    () => (category === 'all' ? projects : projects.filter((p) => categoryKey(p) === category)),
+    () => (category === 'all' ? projects : projects.filter((p) => filterKeys(p).includes(category))),
     [projects, category]
   );
 
@@ -108,8 +118,8 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
     const pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2, active: false };
     const lens = { x: pointer.x, y: pointer.y };
 
-    // Orbit / pan state: x pans the oversized canvas, y drives the page scroll
-    const pan = { x: 0, vx: 0, vy: 0 };
+    // Orbit / pan state: the canvas moves on both axes inside a fixed, non-scrolling screen
+    const pan = { x: savedPan.x, y: savedPan.y, vx: 0, vy: 0 };
     const drag = {
       id: -1,
       active: false,
@@ -119,13 +129,14 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
       lastX: 0,
       lastY: 0,
       lastT: 0,
-      isTouch: false,
     };
     let suppressClick = false;
     let raf = 0;
 
     // Free orbit: the canvas can travel until its outermost cards sit at the centre of the screen
     const maxPanX = () => Math.max(0, panEl.offsetWidth / 2 - stage.clientWidth * 0.12);
+    // Vertical: starts at the top (0) and can travel until the last row reaches the centre
+    const minPanY = () => Math.min(0, -(panEl.offsetHeight - stage.clientHeight * 0.5));
 
     const onMove = (e: PointerEvent) => {
       if (e.pointerType === 'mouse') {
@@ -152,11 +163,10 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
       pan.x += over ? dx * 0.35 : dx;
       pan.vx = (dx / dt) * 16;
 
-      // Touch keeps native vertical scrolling; mouse drives the scroll container
-      if (!drag.isTouch && scrollContainer.current) {
-        scrollContainer.current.scrollTop -= dy;
-        pan.vy = (dy / dt) * 16;
-      }
+      const minY = minPanY();
+      const overY = pan.y > 0 || pan.y < minY;
+      pan.y += overY ? dy * 0.35 : dy;
+      pan.vy = (dy / dt) * 16;
 
       drag.lastX = e.clientX;
       drag.lastY = e.clientY;
@@ -168,7 +178,6 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
       drag.id = e.pointerId;
       drag.active = true;
       drag.moved = false;
-      drag.isTouch = e.pointerType !== 'mouse';
       drag.startX = drag.lastX = e.clientX;
       drag.startY = drag.lastY = e.clientY;
       drag.lastT = performance.now();
@@ -210,14 +219,16 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
         if (pan.x < -limit) { pan.x += (-limit - pan.x) * 0.14; pan.vx *= 0.6; }
         if (Math.abs(pan.vx) < 0.01) pan.vx = 0;
 
-        if (Math.abs(pan.vy) > 0.05 && scrollContainer.current) {
-          scrollContainer.current.scrollTop -= pan.vy;
-          pan.vy *= 0.93;
-        } else {
-          pan.vy = 0;
-        }
+        const minY = minPanY();
+        pan.y += pan.vy;
+        pan.vy *= 0.93;
+        if (pan.y > 0) { pan.y += (0 - pan.y) * 0.14; pan.vy *= 0.6; }
+        if (pan.y < minY) { pan.y += (minY - pan.y) * 0.14; pan.vy *= 0.6; }
+        if (Math.abs(pan.vy) < 0.01) pan.vy = 0;
       }
-      panEl.style.transform = `translate3d(${pan.x.toFixed(2)}px, 0, 0)`;
+      savedPan.x = pan.x;
+      savedPan.y = pan.y;
+      panEl.style.transform = `translate3d(${pan.x.toFixed(2)}px, ${pan.y.toFixed(2)}px, 0)`;
 
       const sectionRect = section.getBoundingClientRect();
       const isVisible = sectionRect.bottom > 0 && sectionRect.top < vh;
@@ -295,7 +306,7 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
   return (
     <section
       ref={sectionRef}
-      className={`fisheye-root relative w-full ${view === 'list' ? 'is-list' : ''}`}
+      className={`fisheye-root relative w-full ${view === 'list' ? 'is-list' : ''} ${view === 'freeview' ? 'is-freeview' : ''}`}
       aria-label={isPt ? 'Trabalhos' : 'Work'}
     >
       {/* Lens overlay: vignette that follows the lens center (sticky to the viewport) */}
@@ -305,30 +316,41 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
         </div>
       )}
 
-      <header className="work-head relative z-[4]">
-        <h1 className="work-head__title">
-          {isPt ? 'Trabalhos selecionados' : 'Selected work'}
-          <sup>{projects.length.toString().padStart(2, '0')}</sup>
-        </h1>
-        <div className="work-head__side">
-          <nav className="view-menu" aria-label={isPt ? 'Visualização' : 'View'}>
-            {VIEWS.map((v) => (
-              <button
-                key={v.id}
-                type="button"
-                className={view === v.id ? 'is-active' : ''}
-                aria-pressed={view === v.id}
-                onClick={() => onChangeView(v.id)}
-              >
-                {isPt ? v.pt : v.en}
-              </button>
-            ))}
-          </nav>
-          <p className="work-head__hint">
-            {view === 'freeview' && (isPt ? 'Clique e arraste para orbitar' : 'Click & drag to orbit')}
-          </p>
-        </div>
-      </header>
+      {/* Header: Index only — the Freeview home shows just the projects */}
+      {view !== 'freeview' && (
+        <header className="work-head relative z-[4]">
+          <h1 className="work-head__title">
+            {isPt ? 'Trabalhos selecionados' : 'Selected work'}
+            <sup>{projects.length.toString().padStart(2, '0')}</sup>
+          </h1>
+          <div className="work-head__side">
+            <nav className="view-menu" aria-label={isPt ? 'Visualização' : 'View'}>
+              <span className="view-menu__modes view-menu__modes--solo">
+                <button
+                  type="button"
+                  className={`view-menu__icon ${view === 'list' ? 'is-on' : ''}`}
+                  aria-pressed={view === 'list'}
+                  aria-label={isPt ? 'Lista' : 'List'}
+                  title={isPt ? 'Lista' : 'List'}
+                  onClick={() => onChangeView('list')}
+                >
+                  <ListIcon />
+                </button>
+                <button
+                  type="button"
+                  className={`view-menu__icon ${view === 'grid' ? 'is-on' : ''}`}
+                  aria-pressed={view === 'grid'}
+                  aria-label="Grid"
+                  title="Grid"
+                  onClick={() => onChangeView('grid')}
+                >
+                  <GridIcon />
+                </button>
+              </span>
+            </nav>
+          </div>
+        </header>
+      )}
 
       {/* Category filter — grid & list only */}
       {view !== 'freeview' && (
@@ -357,34 +379,30 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
 
       {view === 'grid' ? (
         <div className="organic" key={`grid-${category}`}>
-          {visibleProjects.map((project, i) => {
-            const p = ORGANIC[i % ORGANIC.length];
+          {visibleProjects.map((project) => {
             const category = isPt ? project.category : project.categoryEn || project.category;
             return (
-              <button
+              <a
                 key={project.id}
-                type="button"
+                href={getProjectPath(project.id)}
                 className="organic__item"
-                style={{
-                  '--c': p.c,
-                  '--s': p.s,
-                  '--mt': p.mt,
-                  '--ar': p.ar,
-                  '--mc': p.mc,
-                  '--ms': p.ms,
-                } as React.CSSProperties}
-                onClick={() => onOpenProject(project.id)}
+                draggable={false}
+                onClick={(e) => {
+                  if (!isPlainClick(e)) return;
+                  e.preventDefault();
+                  onOpenProject(project.id);
+                }}
                 aria-label={`${project.title} — ${category}, ${project.year}`}
               >
                 <span className="organic__media">
-                  {project.coverImage && <img src={project.coverImage} alt="" loading="lazy" draggable={false} />}
+                  {project.id === 'feausp-academy' ? <FEAUSPCover /> : project.coverImage && <img src={project.coverImage} alt="" loading="lazy" draggable={false} />}
                 </span>
                 <span className="organic__caption">
                   <span className="organic__index">{String(projects.indexOf(project) + 1).padStart(2, '0')}</span>
                   <span className="organic__title">{project.title}</span>
                   <span className="organic__meta">{category}, {project.year}</span>
                 </span>
-              </button>
+              </a>
             );
           })}
         </div>
@@ -395,10 +413,15 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
               const category = isPt ? project.category : project.categoryEn || project.category;
               return (
                 <li key={project.id}>
-                  <button
-                    type="button"
+                  <a
+                    href={getProjectPath(project.id)}
                     className="worklist__row"
-                    onClick={() => onOpenProject(project.id)}
+                    draggable={false}
+                    onClick={(e) => {
+                      if (!isPlainClick(e)) return;
+                      e.preventDefault();
+                      onOpenProject(project.id);
+                    }}
                     aria-label={`${project.title} — ${category}, ${project.year}`}
                   >
                     <span className="worklist__title">
@@ -407,10 +430,10 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
                     </span>
                     <span className="worklist__meta">{category} · {project.year}</span>
                     <span className="worklist__thumb">
-                      {project.coverImage && <img src={project.coverImage} alt="" loading="lazy" draggable={false} />}
+                      {project.id === 'feausp-academy' ? <FEAUSPCover /> : project.coverImage && <img src={project.coverImage} alt="" loading="lazy" draggable={false} />}
                     </span>
                     <ArrowDownRight />
-                  </button>
+                  </a>
                 </li>
               );
             })}
@@ -422,44 +445,42 @@ export const FishEyeGrid: React.FC<FishEyeGridProps> = ({
           <div className="fisheye-grid">
             {projects.map((project, i) => {
               const p = PATTERN[i % PATTERN.length];
+              const isCartelaBrahmiada = project.id === 'cartela-brahmiada';
+              // The Freeview grid now uses a 16:9 row unit; scale Cartela's old row spans
+              // to preserve its previous card shape and size.
+              const rowSpan = isCartelaBrahmiada ? Math.round(p.row * 2.5) : p.col;
+              const mobileRowSpan = isCartelaBrahmiada ? p.mRow * 2 : p.mCol;
               const category = isPt ? project.category : project.categoryEn || project.category;
               return (
                 <div
                   key={project.id}
                   ref={(el) => { cellRefs.current[i] = el; }}
-                  className="fisheye-cell"
+                  className={`fisheye-cell ${isCartelaBrahmiada ? 'fisheye-cell--cartela-brahmiada' : ''}`}
                   style={{
                     '--col': p.col,
-                    '--row': p.row,
+                    '--row': rowSpan,
                     '--mcol': p.mCol,
-                    '--mrow': p.mRow,
+                    '--mrow': mobileRowSpan,
                   } as React.CSSProperties}
                 >
-                  <div
+                  <a
                     ref={(el) => { cardRefs.current[i] = el; }}
+                    href={getProjectPath(project.id)}
                     className="fisheye-card"
-                    role="button"
-                    tabIndex={0}
+                    draggable={false}
                     data-clickable="true"
                     aria-label={`${project.title} — ${category}, ${project.year}`}
-                    onClick={() => onOpenProject(project.id)}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        onOpenProject(project.id);
-                      }
+                    onClick={(e) => {
+                      if (e.defaultPrevented || !isPlainClick(e)) return;
+                      e.preventDefault();
+                      onOpenProject(project.id);
                     }}
                   >
                     <div className="fisheye-media">
                       <CardCover project={project} />
                       <div className="fisheye-shade" />
                     </div>
-                    <div className="fisheye-meta">
-                      <span className="fisheye-index">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="fisheye-title">{project.title}</span>
-                      <span className="fisheye-sub">{category} · {project.year}</span>
-                    </div>
-                  </div>
+                  </a>
                 </div>
               );
             })}

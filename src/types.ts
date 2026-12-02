@@ -21,6 +21,8 @@ export interface Project {
   subtitleEn?: string;
   category: string;
   categoryEn?: string;
+  /** Index filters this project appears under (English keys). Not shown anywhere; defaults to [categoryEn || category]. */
+  filters?: string[];
   year: string;
   client: string;
   agency?: string;

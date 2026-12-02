@@ -183,3 +183,486 @@
   cursor: pointer;
 }
 .mo-cuts button:hover { text-decoration-color: currentColor; }
+
+/* ==========================================================================
+   RÁDIO — choose one of three floating 3D tapes, then play it on Spotify
+   ========================================================================== */
+.radio-root {
+  min-height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-size: 13px;
+  line-height: 1.4;
+  position: relative;
+  padding: 0 clamp(16px, 2vw, 28px);
+  --radio-pad: clamp(130px, 18vh, 180px); /* clears the fixed nav; same top & bottom keeps the tapes centred */
+}
+/* Lead sits over the top of the page so the tapes can centre on the full screen */
+.radio-head {
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  padding: clamp(96px, 14vh, 140px) clamp(16px, 2vw, 28px) 0;
+  pointer-events: none;
+}
+/* The page title stays for screen readers only (sr-only); the lead is the visible heading */
+.radio-lead { text-align: center; opacity: 0.55; font-size: 12px; }
+
+/* ---- Choosing ---------------------------------------------------------- */
+.radio-tapes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 48px);
+}
+.radio-tape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.radio-tape:focus-visible { outline: 2px solid var(--text-color); outline-offset: 8px; border-radius: 8px; }
+
+.radio-choose {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--radio-pad) 0;
+}
+/* Each tape + its own confirmation; the confirmation hangs below without pushing the tapes off-centre */
+.radio-slot { position: relative; display: flex; justify-content: center; }
+.radio-confirm {
+  position: absolute;
+  left: 0; right: 0; top: 100%;
+  padding-top: 8px;
+  display: flex;
+  justify-content: center;
+}
+.radio-confirm__box { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; font-size: 15px; }
+.radio-confirm__box strong { font-weight: 600; }
+.radio-confirm__actions { display: flex; gap: 8px; }
+.radio-confirm__actions button,
+.radio-play__links button {
+  background: none;
+  border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.radio-confirm__actions button:hover { border-color: var(--text-color); }
+.radio-confirm__actions button.is-primary { background: var(--text-color); color: var(--bg-color); border-color: var(--text-color); }
+.radio-confirm__actions button.is-primary:hover { opacity: 0.85; }
+
+/* ---- Playing ----------------------------------------------------------- */
+.radio-play {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Less room on top than below: the deck sits a little above the centre */
+  padding: calc(var(--radio-pad) - 80px) 0 var(--radio-pad);
+}
+/* Deck: tape → now playing → progress → transport → volume */
+.radio-deck {
+  width: min(100%, 440px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.radio-deck__tape {
+  --tape-w: clamp(240px, 28vw, 400px);
+  background: none; border: 0; padding: 0; color: inherit; cursor: pointer;
+}
+.radio-deck__tape .tape-float { --tape-w: inherit; }
+.radio-deck__play {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  border: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--text-color);
+  color: var(--bg-color);
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.radio-deck__play:hover { transform: scale(1.06); }
+.radio-deck__play:active { transform: scale(0.95); }
+.radio-deck__play:disabled { opacity: 0.35; cursor: progress; transform: none; }
+.radio-deck__play:focus-visible { outline: 2px solid var(--text-color); outline-offset: 6px; }
+.radio-deck__error { font-size: 12px; opacity: 0.7; text-align: center; }
+/* Deck: now playing · progress · transport */
+.radio-now { width: 100%; display: flex; align-items: center; gap: 14px; }
+.radio-now__cover {
+  flex: none;
+  width: 64px; height: 64px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--text-color) 10%, transparent);
+}
+.radio-now__cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.radio-now__meta { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.radio-now__title { font-size: 15px; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.radio-now__artist { font-size: 12px; opacity: 0.55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.radio-transport { display: flex; align-items: center; justify-content: center; gap: 22px; }
+.radio-transport__skip {
+  width: 40px; height: 40px;
+  border: 0; border-radius: 50%;
+  background: none; color: inherit;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, background 0.2s ease;
+}
+.radio-transport__skip:hover { opacity: 1; background: color-mix(in srgb, var(--text-color) 8%, transparent); }
+.radio-transport__skip:disabled { opacity: 0.25; cursor: progress; background: none; }
+.radio-transport__skip:focus-visible { outline: 2px solid var(--text-color); outline-offset: 2px; }
+.radio-volume { width: min(100%, 220px); display: flex; align-items: center; gap: 10px; }
+.radio-volume__mute { border: 0; background: none; color: inherit; padding: 4px; cursor: pointer; opacity: 0.7; display: flex; }
+.radio-volume__mute:hover { opacity: 1; }
+.radio-volume input[type='range'] {
+  flex: 1;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--text-color) var(--vol), color-mix(in srgb, var(--text-color) 18%, transparent) var(--vol));
+  cursor: pointer;
+}
+.radio-volume input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; border-radius: 50%; background: var(--text-color); border: 0; }
+.radio-volume input[type='range']::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--text-color); border: 0; }
+.radio-volume input[type='range']:focus-visible { outline: 2px solid var(--text-color); outline-offset: 6px; }
+.radio-transport__spacer { width: 40px; height: 40px; }
+.radio-progress { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+.radio-progress__bar {
+  position: relative;
+  height: 14px; /* comfortable hit area around a 3px line */
+  cursor: pointer;
+  touch-action: none;
+}
+.radio-progress__bar::before,
+.radio-progress__fill {
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  height: 3px;
+  border-radius: 3px;
+  transform: translateY(-50%);
+}
+.radio-progress__bar::before { right: 0; background: color-mix(in srgb, var(--text-color) 15%, transparent); }
+.radio-progress__fill { background: var(--text-color); }
+.radio-progress__bar:hover .radio-progress__fill,
+.radio-progress__bar:focus-visible .radio-progress__fill { height: 5px; }
+.radio-progress__bar:focus-visible { outline: 2px solid var(--text-color); outline-offset: 2px; border-radius: 4px; }
+.radio-progress__time { display: flex; justify-content: space-between; font-size: 11px; opacity: 0.5; font-variant-numeric: tabular-nums; }
+.radio-deck__error a { color: inherit; }
+.radio-deck .radio-play__links { width: 100%; margin-top: 0; }
+.radio-play__links { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 16px; }
+.radio-play__links button { border: 0; padding: 0; text-transform: none; letter-spacing: 0; opacity: 0.55; }
+.radio-play__links button:hover { opacity: 1; }
+.radio-play__links a { font-size: 12px; color: inherit; opacity: 0.55; text-decoration: none; transition: opacity 0.2s ease; }
+.radio-play__links a:hover { opacity: 1; }
+
+/* ---- Floating wrapper -------------------------------------------------- */
+.tape-float {
+  --tape-w: clamp(180px, 22vw, 320px);
+  position: relative;
+  width: var(--tape-w);
+  height: calc(var(--tape-w) * 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1100px;
+  transition: opacity 0.4s ease, filter 0.4s ease;
+}
+.tape-float__bob {
+  transform-style: preserve-3d;
+  animation: tape-bob 4.2s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+.tape-float__poke { transform-style: preserve-3d; }
+.tape-float.is-poke { cursor: pointer; touch-action: manipulation; user-select: none; }
+.tape-float__tilt {
+  transform-style: preserve-3d;
+  transform:
+    rotateX(calc(24deg - var(--ty, 0) * 24deg))
+    rotateY(calc(-22deg + var(--tx, 0) * 40deg))
+    rotateZ(-8deg);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.radio-tape:hover .tape-float__tilt,
+.tape-float.is-picked .tape-float__tilt {
+  transform:
+    rotateX(calc(12deg - var(--ty, 0) * 24deg))
+    rotateY(calc(-8deg + var(--tx, 0) * 40deg))
+    rotateZ(-3deg)
+    scale(1.06);
+}
+.tape-float.is-picked .tape-float__bob { animation-duration: 2.4s; }
+.tape-float.is-dimmed { opacity: 0.3; filter: grayscale(0.6); }
+
+@keyframes tape-bob {
+  0%, 100% { transform: translateY(-4%) rotateZ(-1.5deg); }
+  50% { transform: translateY(5%) rotateZ(1.5deg); }
+}
+/* ---- Cassette (layered CSS 3D) ------------------------------------------
+   Planes from back to front:  back (-d/2) · rear tint (-d/4) · mechanism (0)
+   · window well (+d/4) · label (+d/2 - 1px) · acrylic front (+d/2)
+   The reels sit mid-depth and are seen through a hole in the label, so they
+   shift against the front as the tape tilts.
+   ------------------------------------------------------------------------- */
+.cassette {
+  --w: var(--tape-w);
+  --h: calc(var(--w) * 0.63);
+  --d: calc(var(--w) * 0.12);
+  --shell: rgba(222, 228, 236, 0.06);
+  --edge-hi: rgba(255, 255, 255, 1);
+  --edge-mid: rgba(160, 170, 186, 0.78);
+  --edge-lo: rgba(26, 31, 42, 0.92);
+  --ink: rgba(14, 17, 24, 0.62);
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  transform-style: preserve-3d;
+  font-family: inherit;
+  color: #121217;
+}
+.cassette__face {
+  position: absolute;
+  left: 0; top: 0;
+  width: var(--w);
+  height: var(--h);
+  backface-visibility: visible;
+}
+
+/* Acrylic shells */
+.cassette__front,
+.cassette__back {
+  border-radius: calc(var(--w) * 0.03);
+  background:
+    linear-gradient(118deg,
+      rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.18) 12%, rgba(255, 255, 255, 0) 24%,
+      rgba(255, 255, 255, 0) 54%, rgba(255, 255, 255, 0.4) 57%, rgba(255, 255, 255, 0) 62%),
+    var(--shell);
+  border: 1px solid var(--edge-hi);
+  box-shadow:
+    inset 0 0 0 2px var(--edge-lo),
+    inset 0 0 0 calc(var(--w) * 0.014) rgba(255, 255, 255, 0.4),
+    inset 0 calc(var(--w) * -0.025) calc(var(--w) * 0.035) rgba(14, 18, 26, 0.22);
+}
+.cassette__front::before,
+.cassette__back::before {
+  content: "";
+  position: absolute;
+  inset: 2.6%;
+  border-radius: calc(var(--w) * 0.02);
+  border: 1px solid rgba(26, 31, 42, 0.5);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+}
+.cassette__front { transform: translateZ(calc(var(--d) / 2)); overflow: hidden; }
+.cassette__back { transform: rotateY(180deg) translateZ(calc(var(--d) / 2)); }
+
+/* Inner planes */
+.cassette__rear {
+  transform: translateZ(calc(var(--d) / -4)) scale(0.95);
+  border-radius: calc(var(--w) * 0.025);
+  background: rgba(22, 26, 36, 0.2);
+  box-shadow: inset 0 0 0 1px rgba(22, 26, 36, 0.45);
+}
+.cassette__mech {
+  transform: translateZ(0);
+  border-radius: calc(var(--w) * 0.025);
+  background: radial-gradient(ellipse at 50% 45%, rgba(22, 26, 36, 0.2), rgba(22, 26, 36, 0.05) 75%);
+}
+.cassette__well {
+  transform: translateZ(calc(var(--d) / 4));
+}
+.cassette__well::before,
+.cassette__front .cassette__glass {
+  content: "";
+  position: absolute;
+  left: 25%; top: 31%;
+  width: 50%; height: 24%;
+  border-radius: calc(var(--w) * 0.076);
+}
+.cassette__well::before {
+  border: calc(var(--w) * 0.007) solid rgba(18, 22, 30, 0.6);
+  box-shadow: 0 0 0 calc(var(--w) * 0.004) rgba(255, 255, 255, 0.5);
+}
+
+/* Window glass on the front plane */
+.cassette__glass {
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    inset 0 0 0 2px rgba(14, 17, 24, 0.7),
+    inset 0 calc(var(--w) * 0.012) calc(var(--w) * 0.02) rgba(0, 0, 0, 0.35);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 45%);
+}
+
+/* Edges */
+.cassette__top,
+.cassette__bottom {
+  height: var(--d);
+  top: calc(var(--h) / 2 - var(--d) / 2);
+  background:
+    linear-gradient(180deg, var(--edge-hi) 0 9%, transparent 9% 91%, var(--edge-lo) 91%),
+    repeating-linear-gradient(90deg, transparent 0 calc(var(--w) * 0.05), rgba(26, 31, 42, 0.12) calc(var(--w) * 0.05) calc(var(--w) * 0.052)),
+    linear-gradient(90deg, var(--edge-lo), var(--edge-mid) 10%, var(--edge-hi) 42%, var(--edge-mid) 72%, var(--edge-lo));
+}
+.cassette__top { transform: rotateX(90deg) translateZ(calc(var(--h) / 2)); }
+.cassette__bottom { transform: rotateX(-90deg) translateZ(calc(var(--h) / 2)); }
+.cassette__left,
+.cassette__right {
+  width: var(--d);
+  left: calc(var(--w) / 2 - var(--d) / 2);
+  background:
+    linear-gradient(90deg, var(--edge-hi) 0 9%, transparent 9% 91%, var(--edge-lo) 91%),
+    linear-gradient(180deg, var(--edge-lo), var(--edge-mid) 14%, var(--edge-hi) 50%, var(--edge-mid) 82%, var(--edge-lo));
+}
+.cassette__left { transform: rotateY(-90deg) translateZ(calc(var(--w) / 2)); }
+.cassette__right { transform: rotateY(90deg) translateZ(calc(var(--w) / 2)); }
+
+/* Screws (heads on the front, posts mid-depth) */
+.cassette__screw,
+.cassette__post {
+  position: absolute;
+  width: 3.6%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.cassette__screw {
+  background: radial-gradient(circle at 38% 32%, #ffffff, #c3c9d2 45%, #5d6674 100%);
+  box-shadow: 0 0 0 1px rgba(20, 24, 32, 0.55), 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.cassette__screw::after {
+  content: "";
+  position: absolute; left: 50%; top: 18%;
+  width: 1px; height: 64%;
+  background: rgba(20, 24, 32, 0.8);
+  transform: rotate(45deg);
+}
+.cassette__post {
+  width: 5%;
+  background: radial-gradient(circle, rgba(18, 22, 30, 0.55) 0 35%, rgba(18, 22, 30, 0.25) 36% 100%);
+}
+
+/* Label: paper sticker just behind the acrylic, with a hole for the window */
+.cassette__label {
+  left: 7.5%; top: 8%;
+  width: 85%; height: 64%;
+  transform: translateZ(calc(var(--d) / 2 - 1px));
+  border-radius: calc(var(--w) * 0.018);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0) 25%),
+    var(--label);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3.5% 5% 3%;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 211 100' preserveAspectRatio='none'%3E%3Cpath fill-rule='evenodd' d='M0 0H211V100H0Z M62.15 35.9H148.75A18.75 18.75 0 0 1 148.75 73.4H62.15A18.75 18.75 0 0 1 62.15 35.9Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 211 100' preserveAspectRatio='none'%3E%3Cpath fill-rule='evenodd' d='M0 0H211V100H0Z M62.15 35.9H148.75A18.75 18.75 0 0 1 148.75 73.4H62.15A18.75 18.75 0 0 1 62.15 35.9Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.cassette__label-top,
+.cassette__label-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: calc(var(--w) * 0.03);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.cassette__label-top { border-bottom: 1px solid rgba(0, 0, 0, 0.22); padding-bottom: 3%; }
+.cassette__label-bottom { font-weight: 600; opacity: 0.75; }
+
+/* Mechanism: tape packs + reels */
+.cassette__pack,
+.cassette__reel,
+.cassette__roller {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.cassette__pack {
+  top: 43%;
+  background:
+    repeating-radial-gradient(circle, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 3px),
+    radial-gradient(circle, #2a1d17 0, #4a352a 62%, #1e1511 100%);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4);
+}
+.cassette__pack--l { left: 36%; width: 30%; }
+.cassette__pack--r { left: 64%; width: 18%; }
+.cassette__reel {
+  top: 43%;
+  width: 13%;
+  background:
+    radial-gradient(circle, transparent 0 30%, #ffffff 31% 56%, transparent 57%),
+    repeating-conic-gradient(#ffffff 0 10deg, transparent 10deg 60deg);
+  -webkit-mask: radial-gradient(circle, #000 0 70%, transparent 71%);
+          mask: radial-gradient(circle, #000 0 70%, transparent 71%);
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.5));
+}
+.cassette__reel--l { left: 36%; }
+.cassette__reel--r { left: 64%; }
+.cassette.is-spinning .cassette__reel { animation: reel-spin 2.2s linear infinite; }
+@keyframes reel-spin { to { transform: translate(-50%, -50%) rotate(-360deg); } }
+.cassette__roller {
+  top: 88%;
+  width: 4.2%;
+  background: radial-gradient(circle, #1a1e26 0 30%, #f2f4f7 34% 70%, #6b7482 74%);
+}
+
+/* Trapezoid at the bottom edge with the head openings */
+.cassette__bridge {
+  position: absolute;
+  left: 22%; right: 22%; bottom: 0;
+  height: 19%;
+  clip-path: polygon(7% 0, 93% 0, 100% 100%, 0 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0 4%, rgba(36, 42, 54, 0.5) 4%);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.cassette__bridge span {
+  width: 7%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(12, 14, 20, 0.7);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.dark .cassette {
+  --shell: rgba(170, 180, 196, 0.14);
+  --edge-hi: rgba(240, 244, 250, 0.9);
+  --edge-mid: rgba(110, 120, 136, 0.8);
+  --edge-lo: rgba(6, 8, 12, 0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tape-float__bob, .cassette.is-spinning .cassette__reel { animation: none; }
+}
+
+@media (max-width: 767px) {
+  .radio-slot { flex-direction: column; align-items: center; }
+  .radio-confirm { position: static; padding-top: 0; }
+  .radio-tapes { grid-template-columns: 1fr; gap: 12px; }
+  .tape-float { --tape-w: min(64vw, 280px); }
+  .radio-deck__tape { --tape-w: min(66vw, 300px); }
+}

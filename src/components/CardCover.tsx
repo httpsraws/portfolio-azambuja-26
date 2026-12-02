@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Project } from '../types';
+import { FEAUSPCover } from './FEAUSPCover';
 
 interface CardCoverProps {
   project: Project;
@@ -12,16 +13,17 @@ export const CardCover: React.FC<CardCoverProps> = ({ project }) => {
 
   // Candidate extensions for cover image (.gif, .png, .jpg, .jpeg, .webp)
   const coverCandidates = useMemo(() => {
-    if (!project.coverImage) return [];
-    const match = project.coverImage.match(/^(\/covers\/[^.]+)(\..+)?$/);
+    const coverImage = project.coverImage;
+    if (!coverImage) return [];
+    const match = coverImage.match(/^(\/covers\/[^.]+)(\..+)?$/);
     if (match) {
       const basePath = match[1];
       const exts = ['.gif', '.png', '.jpg', '.jpeg', '.webp'];
       const ext = match[2] || '';
       const remaining = exts.filter((e) => e !== ext);
-      return [project.coverImage, ...remaining.map((e) => `${basePath}${e}`)];
+      return [coverImage, ...remaining.map((e) => `${basePath}${e}`)];
     }
-    return [project.coverImage];
+    return [coverImage];
   }, [project.coverImage]);
 
   const currentCoverSrc = coverCandidates[candidateIdx] || project.coverImage;
@@ -42,8 +44,9 @@ export const CardCover: React.FC<CardCoverProps> = ({ project }) => {
         color: project.textColor === 'light' ? '#ffffff' : '#0f172a',
       }}
     >
-      {/* Real Cover Image / Animated GIF without any lighting or shadow overlays */}
-      {hasValidImageCover ? (
+      {project.id === 'feausp-academy' ? (
+        <FEAUSPCover />
+      ) : hasValidImageCover ? (
         <img
           src={currentCoverSrc}
           alt={project.title}

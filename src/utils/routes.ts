@@ -1,3 +1,4 @@
+import type React from 'react';
 import { PROJECTS } from '../data/projects';
 
 /**
@@ -62,3 +63,16 @@ export const getProjectShareUrl = (index: number): string => {
   const origin = window.location.origin;
   return `${origin}/${getProjectSlug(index)}`;
 };
+
+/** Site path for a project id, e.g. "/04" — used as a real href so projects open in a new tab. */
+export const getProjectPath = (projectId: string): string => {
+  const index = PROJECTS.findIndex((p) => p.id === projectId);
+  return index >= 0 ? `/${getProjectSlug(index)}` : '/';
+};
+
+/**
+ * True for a plain left click. Ctrl/Cmd/Shift/Alt-clicks and middle clicks are left to
+ * the browser so links open in a new tab/window as usual.
+ */
+export const isPlainClick = (e: React.MouseEvent): boolean =>
+  e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;

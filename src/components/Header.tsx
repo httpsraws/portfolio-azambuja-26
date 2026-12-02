@@ -2,7 +2,7 @@ import React from 'react';
 import { Sun, Moon } from 'lucide-react';
 import { ThemeMode, Language } from '../types';
 
-type ActivePage = 'work' | 'about' | 'motion';
+type ActivePage = 'home' | 'work' | 'about' | 'motion' | 'radio';
 
 interface HeaderProps {
   theme: ThemeMode;
@@ -11,7 +11,9 @@ interface HeaderProps {
   onToggleLanguage: () => void;
   activePage: ActivePage;
   onGoHome: () => void;
+  onOpenWork: () => void;
   onOpenMotion: () => void;
+  onOpenRadio: () => void;
   onOpenAbout: () => void;
 }
 
@@ -22,12 +24,15 @@ export const Header: React.FC<HeaderProps> = ({
   onToggleLanguage,
   activePage,
   onGoHome,
+  onOpenWork,
   onOpenMotion,
+  onOpenRadio,
   onOpenAbout,
 }) => {
   const items: { id: ActivePage; label: string; onClick: () => void }[] = [
-    { id: 'work', label: language === 'pt' ? 'TRABALHOS' : 'WORK', onClick: onGoHome },
+    { id: 'work', label: language === 'pt' ? 'TRABALHOS' : 'WORK', onClick: onOpenWork },
     { id: 'motion', label: 'MOTION', onClick: onOpenMotion },
+    { id: 'radio', label: language === 'pt' ? 'RÁDIO' : 'RADIO', onClick: onOpenRadio },
     { id: 'about', label: language === 'pt' ? 'SOBRE' : 'ABOUT', onClick: onOpenAbout },
   ];
 
